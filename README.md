@@ -4,6 +4,16 @@
 **Beruf:** Elektroniker/-in für Betriebstechnik (IHK/Industrie)  
 **LF4-Quellenstand:** 19.10.2026 · **LF2:** ältere Unterlagen bleiben unverändert.
 
+## AP1 – Laufendes Prüfungstraining und Fehlerkartei
+
+**[Projekt 1 – Lernprotokoll vom 30.11.2026](AP1/Pruefungstraining/2026-11-30_Projekt-1.md)**
+
+Enthält die bisherige Auswertung der 30 Auswahlaufgaben, Fehlerkartei, einfache Rechenwege, offene Aufgaben zu Motor/Heizung/Erwärmung und LF5-Schutzmaßnahmen.
+
+**Arbeitsregel für weitere AP1-Lerneinheiten:** Dieses Repository ist die zentrale Ablage. Während aktiver Lernchats regelmäßig Zwischenstände mit Aufgabenreferenz, eigener Antwort, fachlicher Korrektur, kurzem Rechenweg, Merksatz und Lernfortschritt ergänzen. Offene bzw. unsichere Lösungen markieren; keine offiziellen Punktzahlen ohne Bewertungsschlüssel behaupten. Bestehende Unterlagen erhalten und neue Protokolle unter `AP1/Pruefungstraining/` verlinken. Keine Originalseiten fremder Übungsbücher oder personenbezogenen Angaben veröffentlichen (öffentliches Repository).
+
+---
+
 ## AKTUELL: LF4 – Informationstechnische Systeme bereitstellen
 
 **[➡ Zum neuen LF4-Lernbereich mit allen Modulen](LF4/README.md)**
