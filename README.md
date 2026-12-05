@@ -10,6 +10,13 @@
 
 Enthält die bisherige Auswertung der 30 Auswahlaufgaben, Fehlerkartei, einfache Rechenwege, offene Aufgaben zu Motor/Heizung/Erwärmung und LF5-Schutzmaßnahmen.
 
+- [Projekt 2 – 01.12.2026](AP1/Pruefungstraining/2026-12-01_Projekt-2.md)
+- [Projekt 3 – 02.12.2026](AP1/Pruefungstraining/2026-12-02_Projekt-3.md)
+- [Projekt 4 – 03.12.2026](AP1/Pruefungstraining/2026-12-03_Projekt-4.md)
+- [Projekt 5 – 05.12.2026](AP1/Pruefungstraining/2026-12-05_Projekt-5.md)
+
+**Letzter Lernstand:** Projekt 5, Aufgabensatz 2, Aufgabe 10 besprochen; Aufgabe 09 noch offen. Aufgabensatz 1 vorläufig 18/30 bei strenger Wertung ohne offiziellen Lösungsbogen.
+
 **Arbeitsregel für weitere AP1-Lerneinheiten:** Dieses Repository ist die zentrale Ablage. Während aktiver Lernchats regelmäßig Zwischenstände mit Aufgabenreferenz, eigener Antwort, fachlicher Korrektur, kurzem Rechenweg, Merksatz und Lernfortschritt ergänzen. Offene bzw. unsichere Lösungen markieren; keine offiziellen Punktzahlen ohne Bewertungsschlüssel behaupten. Bestehende Unterlagen erhalten und neue Protokolle unter `AP1/Pruefungstraining/` verlinken. Keine Originalseiten fremder Übungsbücher oder personenbezogenen Angaben veröffentlichen (öffentliches Repository).
 
 ---
