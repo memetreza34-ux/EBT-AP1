@@ -23,7 +23,7 @@ Fotoabgleich am 06.12.2026, Seiten 27–33. Eigene Umschreibungen, keine Buchsca
 | 18 | 30 | Netzsystem mit PEN-Aufteilung | TT | IT | TN-S | TN-C-S | TT-C-S | 4 | 4 |
 | 19 | 30 | 150 Ω Schützspule und 2-W-Lampe parallel | 243 mA | 160 mA | 83 mA | 176 mA | 420 mA | – | 1 |
 | 20 | 30 | Impedanzzeiger unterhalb R-Achse | RLC-Reihe kapazitiv | RLC-parallel kapazitiv | RLC-Reihe induktiv | RLC-parallel induktiv | Resonanz | 1 | 1 |
-| 21 | 31 | Sinus mit 200 Hz | Kurve mit 0,5 s | Kurve mit 0,05 s | Kurve mit 0,005 s | weitere ms-Kurve (unscharf) | weitere ms-Kurve (unscharf) | 3 | 3 |
+| 21 | 31 | Sinus mit 200 Hz | Kurve mit 0,5 s | Kurve mit 0,05 s | Kurve mit 0,005 s | Kurve mit 20 ms (etwas unscharf) | Kurve mit 200 ms (etwas unscharf) | 3 | 3 |
 | 22 | 31 | H05VVU 5G1,5, falsche Angabe | 300/500 V | PVC-Adern | PVC-Mantel | kein PE | 1,5 mm² | 4 | 4 |
 | 23 | 31 | Diode parallel zu Solarzelle | Gleichrichtung | Induktionsschutz | Überhitzung vermeiden | Rückspeisung verhindern | Überlastschutz | 2 | 3 |
 | 24 | 31 | Keine Datenschutzmaßnahme laut Buch | Zutritt | Zugang | Zugriff | Eingabe | Sicherungskopie | 4 | 5? |
