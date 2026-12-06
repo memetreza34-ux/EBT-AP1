@@ -8,7 +8,7 @@ Fotoabgleich am 06.12.2026, Seiten 69–76. Sinngemäße Kurzfassungen, keine Bu
 | 03 | 69 | Impedanz LC-Reihe über Frequenz | linear steigend | linear fallend | gekrümmt fallend | Minimum bei Resonanz | Maximum in der Mitte | – | 4 |
 | 04 | 70 | Wo Spannungsfreiheit feststellen? | hinter Ausschaltstelle | direkt Arbeitsstelle | beliebige Stelle | Hauptverteilung | mindestens fünf Stellen | 1? | 2 |
 | 05 | 70 | Vorteil Elektrolytkondensator | sehr hohe Spannung | nur AC | kleine Kapazität/groß | hohe Kapazität/klein | nur Kompensation | 4 | 4 |
-| 06 | 70 | Richtige Diodenbrücke | Schaltbild 1 | Schaltbild 2 | Schaltbild 3 | Schaltbild 4 | Schaltbild 5, gemeinsame Kathoden am Pluspol | – | 5 |
+| 06 | 70 | Richtige Diodenbrücke | Kathoden −/1/−/2 | Kathoden 1/1/−/+ | Kathoden −/+/2/2 | Kathoden 1/+/−/+ | Kathoden 1/+/2/+ | – | 5 |
 | 07 | 70 | Dargestelltes Pneumatikbauteil RZ1 | Stromregelventil | Rückschlagventil | Drosselventil | Drossel-Rückschlagventil | Endlagendämpfung | 4 | 4 |
 | 08 | 71 | Reedkontakt | elektromechanisch | pneumatisch | berührungslos magnetisch | elektrisches Feld | nur Hydraulik | 3 | 3 |
 | 09 | 71 | Einfachwirkender Zylinder | zwei Druckluftanschlüsse | gleiche Kraft in beide Richtungen | bevorzugt hängende Lasten | Federrückstellung | immer Stahlkörper | 1 | 4 |
@@ -34,5 +34,5 @@ Fotoabgleich am 06.12.2026, Seiten 69–76. Sinngemäße Kurzfassungen, keine Bu
 | 29 | 75 | Pneumatikplan mit Drossel-Rückschlagventilen | Zuluftdrosselung | Abluftdrosselung | 5/3-Ventil | einfachwirkender Zylinder | RZ2 reine Drossel | 1 | 1 |
 | 30 | 76 | Bistabiles 5/2-Ventil, zwei Magnete | einseitig betätigt mit Feder | 5/3 mit Feder | 5/2 mit Feder | 5/2 mit Handhilfe und Feder | 5/2-Impulsventil mit Handhilfe | 5 | 5 |
 
-06: Die fünf Diodenbrückensymbole sind aus dem Foto nur unzureichend trennscharf in Text zu übertragen; bei Wiederholung Originalbild nutzen. 14: Bildzeichen 1–3 und 5 nur grob beschrieben; genaue Symbolbezeichnungen prüfen. 20: Router-Frage mehrdeutig; Router können auch gleichartige IP-Netze verbinden, und leiten Pakete anhand Zieladresse weiter. 03: Das ideale Z-Minimum ist spitz, keine mathematische Parabel.
+06: Kathodenpositionen sind in der Reihenfolge oben links / oben rechts / unten links / unten rechts angegeben. Eckpunkte: 1 oben, 2 unten, Minus links, Plus rechts. Aus vergrößertem Originalfoto abgelesen; die richtige Variante hat zwei Kathoden am Pluspol und zwei Anoden am Minuspol. 14: Bildzeichen 1–3 und 5 nur grob beschrieben; genaue Symbolbezeichnungen prüfen. 20: Router-Frage mehrdeutig; Router können auch gleichartige IP-Netze verbinden, und leiten Pakete anhand Zieladresse weiter. 03: Das ideale Z-Minimum ist spitz, keine mathematische Parabel.
 Quellen: S.69 IMG_FFA3739F; S.70 IMG_3A4630D8; S.71 IMG_FB7DF879; S.72 IMG_44A2F58A; S.73 IMG_A3F9C2A6; S.74 IMG_FAA985EC; S.75 IMG_34337C8C; S.76 IMG_C33E1F52. Rechenwege und Aufgabensatz 2 im Lernprotokoll.
