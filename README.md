@@ -6,6 +6,11 @@
 
 ## AP1 – Laufendes Prüfungstraining und Fehlerkartei
 
+**[Persönliche Wiederholungszentrale – alle 150 Auswahlaufgaben und Fehlerliste](AP1/Pruefungstraining/Wiederholungszentrale.md)**
+
+Fotoabgleich 06.12.2026: fünf Antwortkarteien mit je 30 Aufgaben, jeweils fünf nummerierte Optionen (eigene Kurzfassungen), eigene Wahl und erwartete Lösung. 78 offene, abweichende oder zu prüfende Einträge als Lernliste. [Fotoindex mit 113 Aufnahmen](AP1/Pruefungstraining/Fotoindex.md). Die schriftlichen Aufgabensätze und Rechenwege stehen weiterhin in den fünf Lernprotokollen. Grafische/unscharfe Varianten und strittige Lösungen gekennzeichnet; Projekt 5, Aufgabensatz 2, Nr. 09 (S.105) fehlt als vollständiges Foto.
+
+
 **[Projekt 1 – Lernprotokoll vom 30.11.2026](AP1/Pruefungstraining/2026-11-30_Projekt-1.md)**
 
 Enthält die bisherige Auswertung der 30 Auswahlaufgaben, Fehlerkartei, einfache Rechenwege, offene Aufgaben zu Motor/Heizung/Erwärmung und LF5-Schutzmaßnahmen.
