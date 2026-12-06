@@ -1,5 +1,5 @@
 # Projekt 2 – Auswahlaufgaben mit Antwortoptionen
-Fotoabgleich am 06.12.2026, Seiten 27–32 und angeschnittene Seite 33. Eigene Umschreibungen, keine Buchscans. Nummern entsprechen dem Buch. Eigene Wahl und fachliche Lösung laut [Lernprotokoll](2026-12-01_Projekt-2.md), weiterhin ohne offiziellen Schlüssel. ? = Unsicherheit; – = offen.
+Fotoabgleich am 06.12.2026, Seiten 27–33. Eigene Umschreibungen, keine Buchscans. Nummern entsprechen dem Buch. Eigene Wahl und fachliche Lösung laut [Lernprotokoll](2026-12-01_Projekt-2.md), weiterhin ohne offiziellen Schlüssel. ? = Unsicherheit; – = offen.
 
 | Nr. | Seite | Frage/Thema | 1 | 2 | 3 | 4 | 5 | Eigene Wahl | Erwartet |
 |---|---:|---|---|---|---|---|---|---:|---:|
@@ -32,7 +32,7 @@ Fotoabgleich am 06.12.2026, Seiten 27–32 und angeschnittene Seite 33. Eigene U
 | 27 | 32 | Selektivität Schmelzsicherungen | nur LS | mit Zeitschalter | nur NH | Bemessungsstromverhältnis mindestens 1,6 | Verhältnis mindestens 16 | 4 | 4 |
 | 28 | 32 | Max. Übergangswiderstand Klemme (Lehrbuchregel) | 50 mΩ | 100 mΩ | 10 mΩ pro m | Widerstand 1 m der Leitung | abhängig vom Strom, keine Angabe | 2 | 4 |
 | 29 | 32 | Motorschutzschalter als Leitungsschutz | nie | bis 4 mm² | Schaltvermögen mind. 6000 A | nur DC | nur mit RCD | – | 3? |
-| 30 | 33 | Abschaltbedingung TN | nicht vollständig lesbar | nicht vollständig lesbar | nicht vollständig lesbar | Ja, Bezug auf 5 s | Ja, Bezug auf 0,4 s | 5 | 5? |
+| 30 | 33 | 25-A-Schmelzsicherung, Fehlerstrom 230 A, Abschaltbedingung | Nein, max. 1 s | Nein, max. 0,2 s | Nein, max. 0,1 s | Ja, max. 5 s | Ja, max. 0,4 s | 5 | 5? |
 
 09: Die Bezeichnung BCD im Buch ist hier unsauber; tatsächlich werden Hex-Ziffern in Binärgruppen umgesetzt. 13, 24, 25, 29, 30 bleiben fachlich/prüfungsbezogen vorläufig; allgemeine Normenlage nicht aus den Antwortoptionen ableiten.
-Quellen: S.27 IMG_4CC6E632; S.28 IMG_9A66AA47; S.29 IMG_D07E7053; S.30 IMG_55152FE1; S.31 IMG_18F7D31D; S.32 und Seitenrand 33 IMG_F5C7C4D2. Symboloptionen nur verbal beschrieben. Aufgabensatz 2 und Rechenwege siehe Lernprotokoll.
+Quellen: S.27 IMG_4CC6E632; S.28 IMG_9A66AA47; S.29 IMG_D07E7053; S.30 IMG_55152FE1; S.31 IMG_18F7D31D; S.32 IMG_F5C7C4D2; S.33 IMG_AB3FA216. Symboloptionen nur verbal beschrieben. Aufgabensatz 2 und Rechenwege siehe Lernprotokoll.
