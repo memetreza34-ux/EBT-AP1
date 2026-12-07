@@ -6,6 +6,11 @@
 
 ## AP1 – Laufendes Prüfungstraining und Fehlerkartei
 
+**[Schriftliche Aufgaben – alle fünf Projekte, 50 Hauptaufgabennummern](AP1/Pruefungstraining/Schriftliche_Aufgaben_Lernkartei.md)**
+
+Ergänzt 07.12.2026: 49 schriftliche Hauptaufgaben mit Lösungskern und Lernlücken, eine fehlende Vorlage (Projekt 5/2/09). Vollständiger Dateinamenabgleich der 113 vorhandenen Fotos im Fotoindex.
+
+
 **[Persönliche Wiederholungszentrale – alle 150 Auswahlaufgaben und Fehlerliste](AP1/Pruefungstraining/Wiederholungszentrale.md)**
 
 Fotoabgleich 06.12.2026: fünf Antwortkarteien mit je 30 Aufgaben, jeweils fünf nummerierte Optionen (eigene Kurzfassungen), eigene Wahl und erwartete Lösung. 78 offene, abweichende oder zu prüfende Einträge als Lernliste. [Fotoindex mit 113 Aufnahmen](AP1/Pruefungstraining/Fotoindex.md). Die schriftlichen Aufgabensätze und Rechenwege stehen weiterhin in den fünf Lernprotokollen. Grafische/unscharfe Varianten und strittige Lösungen gekennzeichnet; Projekt 5, Aufgabensatz 2, Nr. 09 (S.105) fehlt als vollständiges Foto.
