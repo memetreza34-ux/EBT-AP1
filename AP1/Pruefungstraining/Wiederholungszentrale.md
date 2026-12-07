@@ -111,4 +111,9 @@ Diese Zählung folgt den expliziten Einträgen in den neuen Karteien; sie ist ko
 | 5 | 30 | 95 | RLC-Reihenschaltung bei Resonanz, 60 V | 5 | 3 (5 mathematisch gleichwertig) | prüfen |
 
 ## Schriftliche Aufgaben
+
+**[Zentrale Kartei aller 50 schriftlichen Hauptaufgaben](Schriftliche_Aufgaben_Lernkartei.md)**
+
+Ergänzt 07.12.2026: 49 Hauptaufgaben mit Lösungskern und dokumentiertem Eigenversuch bzw. Lernlücke; Aufgabe 09 in Projekt 5 als fehlend gekennzeichnet. Bei nicht dokumentierten Einzelantworten keine Bewertung erfinden.
+
 Die Lernprotokolle enthalten die bereits besprochenen Lösungen, eigene Rechenansätze, Merksätze und Korrekturen zu den Aufgabensätzen 2. Projekt 1–4: Aufgaben 01–10 dokumentiert. Projekt 5: 01–08 und 10 dokumentiert. Projekt 5/2/09 (S.105) nur angeschnitten in der Nachbarseite, keine vollständige Fotoaufnahme im gesichteten Bestand; weiterhin offen. Die schriftlichen Antworten wurden nicht sämtlich neu Wort für Wort transkribiert. Unsicherheiten und ursprüngliche Rechenfehler stehen in den jeweiligen Protokollen. Originalbuchseiten werden nicht veröffentlicht.
