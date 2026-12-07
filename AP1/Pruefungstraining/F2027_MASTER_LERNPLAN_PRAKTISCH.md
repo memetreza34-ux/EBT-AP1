@@ -1,0 +1,37 @@
+# Master-Lernplan praktische AP1 F27 3090 – Holzablängeinheit
+Stand 07.12.2026. Eigene Lernstruktur; kein Originalaufgabensatz. Start: 1.01 CEE-Stecker. Noch kein Kapitel als bestanden markiert.
+Quellen: [F27 3090 B1](https://www.ihk.de/blueprint/servlet/resource/blob/7200772/0c0fd3e56e587adfd8372dd46032ba9e/f27-3090-b1-data.pdf), [Standardbereitstellung](https://www.ihk.de/blueprint/servlet/resource/blob/5093844/0c9dfb3b2f8e12b36053a856bafbfb21/3150-3090-standard-ab-s19-data.pdf), [PAL Aktualisierungen](https://www.ihk.de/stuttgart/pal/berufe-a-bis-z/elektroniker-in-fuer-betriebstechnik-3090--5093198).
+## Lernmethode
+Je Betriebsmittel: Name, Erkennung/Bild, Kennzeichen, Symbol, Funktion in Anlage, Aufbau, physikalisches Prinzip, Bauarten, Daten, Anschlüsse, Verdrahtung, Auswahl, Berechnungen, Vergleich, Sicherheit, Besichtigung, Messen/Prüfen, Fehlerbilder, eigene mögliche Fachgesprächsfragen mit Musterantworten, anschließende Abfrage ohne Hilfe. Nicht zutreffende Punkte überspringen. Status offen/in Arbeit/wiederholen/sicher; Nutzerantworten und Fehler dokumentieren. Praktische Arbeiten unter fachlicher Aufsicht.
+## Phase 1 – 86 Lernpunkte Betriebsmittel
+1.01 CEE; 1.02 T1 Netzteil; 1.03 F1 D01; 1.04 Sockel; 1.05 Kappe/Passeinsatz; 1.06 F2 C4 DC; 1.07 B16 LS; 1.08 F3 Motorschutzschalter; 1.09 Motorschutzrelais; 1.10 RCD 25A/30mA; 1.11 RCBO B16/10mA; 1.12 Schuko.
+1.13 Q1 Schütz; 1.14 Hilfskontakte; 1.15 Relais; 1.16 Löschglied; 1.17 Freilaufdiode; 1.18 M1 Motor; 1.19 Klemmbrett; 1.20 Stator/Rotor; 1.21 M4; 1.22 mechanische Verriegelung.
+1.23 S1; 1.24 S2; 1.25 S3; 1.26 S4; 1.27 S5 (Wahlschalter); 1.28 1-0-1; 1.29 NO; 1.30 NC; 1.31 Wechsler; 1.32 P1-P3; 1.33 LED-Einbauelement; 1.34 Adapter; 1.35 Bediengehäuse; 1.36 Blindverschraubung.
+1.37 B10 Druck; 1.38 B11; 1.39 B12; 1.40 B13; 1.41 B14; 1.42 B15; 1.43 induktiv; 1.44 kapazitiv; 1.45 optisch; 1.46 M2; 1.47 M3; 1.48 Zylinder; 1.49 Druckluft.
+1.50 Lochstreifenplatine; 1.51 Stiftleiste; 1.52 X10; 1.53 Schiebeschalter; 1.54 P11-P15; 1.55 R11-R15; 1.56 Kupferdraht; 1.57 Löten; 1.58 Leiterbahnunterbrechung.
+1.59 H07V-K; 1.60 H05V-K; 1.61 H07RN-F; 1.62 Y-JZ; 1.63 PE; 1.64 N; 1.65 Aderendhülsen; 1.66 Doppelhülsen; 1.67 Kabelschuhe; 1.68 Durchgangsklemme; 1.69 PE-Klemme; 1.70 Doppelstock; 1.71 Brücke; 1.72 Abschlussplatte; 1.73 Endhalter; 1.74 Klemmenbeschriftung; 1.75 Tragschiene; 1.76 Kanal; 1.77 Montageplatte; 1.78 PE-Anschluss; 1.79 Zugentlastung; 1.80 BMK.
+1.81 K1 SPS; 1.82 Eingänge; 1.83 Relaisausgänge; 1.84 Transistorausgänge (Vergleich); 1.85 Speichermedium; 1.86 Schnittstelle. Standardpositionen 1–47, 48b und alternativ 48a berücksichtigen; zusätzliche Lehrthemen sind nicht zwingend verbaut.
+## Phase 2 – Grundlagen
+2.01 U/I/R/P, 2.02 Ohm/Kirchhoff, 2.03 AC/DC/Drehstrom, 2.04 230/400 und sqrt3, 2.05 f/T/Effektivwert, 2.06 P/Q/S, 2.07 cos phi, 2.08 eta/Verluste, 2.09 Induktion/Magnetismus, 2.10 Stern/Dreieck, 2.11 Schlupf/Drehzahl/Drehmoment, 2.12 Anlauf, 2.13 Querschnitt, 2.14 Spannungsfall, 2.15 Fehlerarten, 2.16 Stromwirkung, 2.17 Netzformen, 2.18 N/PE/PEN, 2.19 Schutzkonzept, 2.20 Abschaltung, 2.21 SELV/PELV/FELV, 2.22 Trennung, 2.23 Schutztrennung, 2.24 Schutzklassen, 2.25 IP, 2.26 S1/Klasse B, 2.27 Selektivität, 2.28 fünf Regeln, 2.29 DGUV/VDE, 2.30 Not-Halt/Not-Aus/Sicherheitssteuerungen.
+## Phase 3 – Prozess
+S.6–8 Grundstellung, S1, manuelle Zuführung/B13, S5/M2, B15, S3/M1/Q1/M3, S4/B14, Niederhalter hoch, nächster Schnitt. Druck-/Motorschutzfehler, Quittierung, Spannungsausfall, Wiederanlauf. Abweichung Kundenfunktion/Programm und reale Maschinensicherheit.
+## Phase 4 – Dokumente
+F27 S.1–2 Formalia, 3–4 Simulation/Bestückung, 5 Material, 6–8 Auftrag/Technologie/Planung, S.9 Blatt4 Montage, S.10 Blatt5 Bedienung, S.11 Blatt6 Klemmen X1 230/400V, X2 DC, X3 Bedienung, X4 SPS, S.12 Blatt7 X10, S.13 Blatt8 Netzteil/PELV, S.14 Blatt9 Motor, S.15 Blatt10 Steuerkreis/Simulation, S.16–17 Blatt11–12 Eingänge, S.18–19 Blatt13–14 Ausgänge, S.20 Zuordnung, S.21–22 Grundprogramm, S.23–24 Prüfprotokoll, S.25–27 graues Programm. BMK, Kontakte, Potentiale, Verweise, Strompfade, Klemmen/Brücken, Änderungen, Zeichnen und Kostenplanung.
+## Phase 5 – Aufbau
+Arbeitsplanung, Werkzeugauswahl, sichere Arbeitsstelle, Montageplatte/Bedienpult, Leitungswege/Querschnitt/Farbe, Abisolieren/Crimpen, Klemmdrehmoment/Herstellerangaben, Zugentlastung, Beschriftung, Platinenbestückung, Löten, Leiterbahnunterbrechung, Punkt-zu-Punkt-Kontrolle. Werkzeuge und Prüfmittel aus Standard S.9 einschließlich Multimeter, VDE-Prüfgerät; zweipoliger Spannungsprüfer zur Feststellung der Spannungsfreiheit.
+## Phase 6 – SPS
+EVA, Zyklus, Hardware, Relais- vs Transistorausgang, Adressen/Zuordnung, FBS/FUP/KOP, UND/ODER/NICHT, RS/SR, Merker, Zeiten/Flanken als Zusatz, Signalzustände, Grundprogramm A1–A3/A6/A9/A10, graues Programm zusätzlich E6/E8/E9/E14/A7/A8, Verriegelung, Kommentare, sichern/übertragen/online beobachten, sichere Tests.
+## Phase 7 – Auftragsänderung
+Auftrag lesen, Soll/Ist, Material, Zeit, Planrevision, Montage/Verdrahtung, SPS, Prüfen/Protokoll. M4 Wendeschütz, B11/B12, P14/P15, E14 und RCBO/Schuko sind plausible Übungsszenarien, nicht bestätigt; auch Direktanlauf, Stern-Dreieck, Dahlander, Zusatzsensor und Meldeleuchte üben. F3 Bereich 2,2–3,2A vs M1 3,25A mit Ausbilder/PAL klären.
+## Phase 8 – Besichtigung (S.23)
+Dokumente, korrekte Betriebsmittel/Schäden/BMK, Anschlüsse/Abisolierung/Befestigung, Leitungswahl/Verlegung, PE/N, Berührschutz, Schutzgeräteauswahl/Einstellung, Mängel. Befund/Abhilfe/Wiederprüfung.
+## Phase 9 – Messen
+VDE 0100-600, Messgeräte/Messkategorie, sichere Spannungsfreiheitsprüfung, Schutzleiterdurchgängigkeit (Messleitungsabgleich, Prüfstrom, Bewertung), Isolation (Messpunkte/Spannung/Grenzwerte/empfindliche Elektronik), Drehfeld, 24V/230V/400V, Strom/Widerstand/Diodentest, zusätzliche Nachweise nach Anlagenumfang: Schleifenimpedanz, Kurzschlussstrom, RCD-Auslösezeit/-strom, Polarität. Keine pauschalen PE-Grenzwerte; keine fiktiven Messwerte.
+## Phase 10 – Erprobung
+Grundzustand, Anzeigen, Start/Stop, Endlagen, Störungen, Druckausfall, Motorschutz, Quittierung, Rückkehr Spannung, Verriegelungen, Soll/Ist-Tabelle, Freigabe erst nach erforderlichen Nachweisen. 
+## Phase 11 – Dokumentation/Fehlersuche
+S.23–24 Prüfprotokoll inkl. Kopfdaten, Anlass, Messpunkte/Werte, Bewertung, Mängel, Ort/Datum/Unterschriften; betriebliche Alternative erlaubt. Materialliste/Kosten, Montage-, Klemmen-, Stromlaufpläne, SPS-Zuordnung/Programm/Version, Arbeitsplan, Funktions-/Fehlerprotokoll. Mitbringen beide Hefte, vorbereitete Anlage/Doku, Prüfprotokoll, unterschriebene Sicherheitsunterweisung, graues SPS-Programm auf Medium, Werkzeuge/PPE/Hilfsmittel, bei abweichenden Montagezeichnungen weiße Kopie. Weitere konkrete Prüfungsblätter am Prüfungstag unbekannt. Fehlersuche systematisch entlang Versorgung/Eingang/Logik/Ausgang/Aktor.
+## Phase 12 – Fachgespräch und Simulation
+Eigene Fragen je Bauteil, Plan, Schutz, Messung, SPS, Fehler, Erweiterung; kurze fachlich korrekte Musterantworten, freie mündliche Abfrage, vollständiger Übungsauftrag unter Prüfungszeit (6,5h inkl. situativer Gespräche bis 10 min gemäß Standard/Einladung), Bewertung nach eigener Lernrubrik, Wiederholung offener Kapitel. 
+## Grenzen
+Keine echten Änderungsaufträge oder unbekannten Prüfungsbögen behaupten. Hersteller/SPS/Messgerät, tatsächlicher Aufbau und aktuelle PAL-Korrekturen prüfen. Reihenfolge und Übungsumfang eigene didaktische Entscheidung, kein amtlicher Fragenkatalog.
