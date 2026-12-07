@@ -1,0 +1,23 @@
+# Verbindlicher Lernfahrplan bis 31.01.2027
+Stand 07.12.2026. Dieser Plan ersetzt die Lernreihenfolge des Masterplans, nicht dessen Inhaltsumfang. Masterplan: [vollständiger Themenkatalog](F2027_MASTER_LERNPLAN_PRAKTISCH.md).
+Ziel: alle Kerninhalte bis 17.01.2027 bearbeiten, bis 24.01. anwenden und prüfen, letzte Woche Vertiefung, Zubehör und Reserve. Kein amtlicher Fragenkatalog. Zeitbudget als Vorschlag 7–9 h/Woche inkl. Wiederholung, praktische Übung nach Möglichkeit zusätzlich im Betrieb; tatsächliches Zeitbudget noch unbekannt. 8 Wochen = 56–72 h bei diesem Ansatz. Keine Garantie vollständiger Beherrschung.
+
+## Priorität A: unverzichtbar
+Sicherheit (fünf Regeln, Spannungsfreiheit, PE), F1/F2/F3, T1/PELV/SELV, Q1/Hilfskontakte/Spule/Freilaufdiode, M1 samt Typenschild und Stern/Dreieck, Direktanlauf, Drehstrom, RCD/RCBO, K1 SPS, Sensoren B10–B15, S1–S5, P1–P3, M2/M3, X1–X4/X10, Simulationsplatine mit LEDs/Widerständen, Leitungen/Klemmen/Schutzleiter und sichere Verdrahtung. Alle 27 Seiten, Grund- und Durchführungsprogramm, Besichtigen/Erproben/Messen und Prüfprotokoll, Fehlerdiagnose, Fachgespräch, Wendeschütz und mögliche M4-Erweiterung. M4 und RCBO-Einbau nicht bestätigt.
+## Priorität B: ergänzend
+Selektivität, Netzformen, Abschaltbedingungen, zusätzliche Messungen bei entsprechender Erweiterung, PNP/NPN, Sensorbauarten, Pneumatik-Grundlagen, Leitungsberechnung, weitere SPS-Logik, Relaisvergleich, alternative Motoranläufe, Material-/Kostenplanung, Werkzeuganwendung.
+## Priorität C: kurz und zum Schluss
+Montagezubehör im Detail (Endhalter, Abschlussplatten, Adapter, Blindverschraubungen, Befestigungsteile, Beschriftungen), spezielle SPS-Kommunikation, seltene Sensortypen, vertiefte Dahlander-Theorie. Praktisch notwendige Montage-/Berührschutzfunktion von Zubehör bereits bei Aufbau/Besichtigung behandeln. Sicherheitswissen nie aufschieben. Jeden Masterplanpunkt am Ende abgleichen.
+
+## Wochenplan
+1. 07.–13.12.: kurze Sicherheitsunterweisung und Überblick S.6–8; Bauteile F1/F2/F3, Q1, Hilfskontakte, M1, Klemmbrett, Direktanlauf, Typenschild und Stern/Dreieck. Schaltzeichen und Fachgespräch sofort. S.14 Hauptstromkreis.
+2. 14.–20.12.: T1, 24 V, PELV/SELV, PE/N/PEN, CEE, RCD/RCBO/Schuko, Leitungen/Schutzmaßnahmen, F1/F2-Verknüpfung, S.13/15. Schutzleiter und Isolation theoretisch einführen.
+3. 21.–27.12.: S1–S5, P1–P3, B10–B15, M2/M3, X10, LEDs/Widerstände/Schiebeschalter, Montage/Verdrahtung/Klemmen, S.3–12, 16–20. Signalwege und Anlagenfunktion. Feiertage berücksichtigen; Rückstände priorisieren.
+4. 28.12.–03.01.: SPS K1, EVA, Zyklus, I/O, UND/ODER/NICHT, RS/SR, Merker, Zuordnung, Grundprogramm S.21–22, graues Programm S.25–27, Übertragen/Testen. Jeden Pfad und Störfall erklären.
+5. 04.–10.01.: M4/Wendeschütz, elektrische/mechanische/SPS-Verriegelung, Endlagen, zusätzlicher Schutz, plausible RCBO-Steckdosen-Erweiterung; Plansätze und Zuordnung ändern, alternative Erweiterungen kurz. Konkrete Auftragsänderung unbekannt.
+6. 11.–17.01.: VDE-Prüfprotokoll S.23–24 vollständig; Besichtigung, Schutzleiterdurchgängigkeit, Isolation, Drehfeld, Erprobung, Grenzwerte und Beurteilung, Messgeräte, bei entsprechender Anlage RCD/Schleifenimpedanz, Störsimulation, Dokumente und Mitbringliste. Kernwissen abgeschlossen.
+7. 18.–24.01.: eigener vollständiger Übungsauftrag, Pläne lesen/ändern, Materialliste, Arbeitsplan, SPS, Fehlerdiagnose, Protokoll und Fachgespräch; praktische Übung nur unter fachlicher Aufsicht. Schwächen erneut bearbeiten. Simulation nach tatsächlicher Prüfungszeit/Einladung.
+8. 25.–31.01.: Restpunkte B/C, Zubehör, ergänzende Sensoren/Pneumatik, Dahlander, Zusatzlogik, alle Masterplanpunkte abhaken, zweite gezielte Simulation, Wiederholung, Reserve.
+
+## Lernmethode und Kontrolle
+5 Einheiten à 60 min + 1 Wochenübung 2–3 h (optional eine weitere Stunde): 7–9 h/Woche. Pro Bauteil: Name/Bild/BMK/Symbol, Funktion und konkreter Anlagenbezug, Aufbau, Daten/Anschluss, Auswahl, Berechnung, Besichtigung/Messung, Fehler, mögliche Fachgesprächsfragen, eigene Antworten. Kleine Bauteile gruppieren. Nach 1, 3 und 7 Tagen kurz wiederholen. Wöchentlich gemischter Test, Ziel mindestens 80 % als eigene Lernmarke, sicherheitskritische Fehler müssen korrigiert sein; kein amtlicher Bestehensmaßstab. Status offen/in Arbeit/wiederholen/sicher plus Nachweise; keine Punkte ohne Abfrage als sicher markieren. Bei Zeitmangel C kürzen und B gezielt bündeln, A nicht streichen. Praktische Übungen und echte Messwerte nur mit Ausbilder, tatsächlicher SPS-/Prüfgerätetyp noch offen. Start: Sicherheit kompakt, danach F3 Motorschutzschalter und Q1/M1. 
