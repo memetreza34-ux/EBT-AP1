@@ -1,0 +1,9 @@
+# Vergleich AP1-Auftragsänderungen (07.12.2026)
+Eigene Ableitungen aus öffentlichen Bereitstellungsunterlagen, keine verifizierten Original-Änderungsaufträge.
+- F25 Walzentrockner: M5 sowie zusätzliche Anzeigen im Technologieschema, möglicher zusätzlicher Antrieb/Drehzahlumschaltung; Programmscreenshots nicht vollständig abrufbar.
+- H25 Förderband mit Einschub: M2 Kompressor im Grundplan mit einem Schütz; A6/A7 im Durchführungsprogramm gegenseitig verriegelt, zwei unterschiedliche Setzbedingungen und weitere Motorschutz-Eingänge; zwei Betriebszustände (Drehzahlumschaltung naheliegend, nicht bestätigt).
+- F26 Mischer: M4 Rührwerk im Schema, A9/A10 gegenseitig verriegelt, E6 und E8 sowie Merkerlogik. Zwei Betriebszustände, Richtung oder Drehzahl nicht sicher ableitbar.
+- H26 Tafelschere: M3 Verstellmotor, Endlagensensoren B10/B11, A7/A8 gegenseitig verriegelt, A9 Schneidventil nur ohne A7/A8. Wendeschaltung naheliegend.
+- F27 Holzablängeinheit: M4 Stempel mit horizontalem Doppelpfeil, B11/B12, P14/P15; A7/A8 gegenseitig verriegelt, A8 Speicher, zusätzlicher Störungseingang E14. Wendeschaltung für Stempel sehr plausibel. Kein verbindlicher Änderungsauftrag. FI/LS könnte für Servicesteckdose dienen, aber nicht nachgewiesen.
+- 2024: Bereitstellungs-PDFs gefunden, relevante Screenshots nicht abrufbar, keine sichere Rekonstruktion.
+Quellen: https://www.ihk.de/stuttgart/pal/berufe-a-bis-z/elektroniker-in-fuer-betriebstechnik-3090--5093198 ; https://www.ihk.de/blueprint/servlet/resource/blob/6279138/4f657de0ad12f2cb9c1d981afc2ae13c/f25-3090-b1-data.pdf ; https://www.ihk.de/blueprint/servlet/resource/blob/7200772/0c0fd3e56e587adfd8372dd46032ba9e/f27-3090-b1-data.pdf . Für H25/F26/H26 Seiten 6, 25–27 der verlinkten IHK-PDFs. Lernprioritäten: Wendeschütz, elektrische/mechanische Verriegelung, Endlagen, Motorschutz, SPS, Servicesteckdose/FI-LS, VDE-Prüfung. Keine eigenmächtige Verdrahtung ohne Auftrag und fachliche Aufsicht.
