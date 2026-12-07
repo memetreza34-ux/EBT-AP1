@@ -105,3 +105,6 @@ Stand 06.12.2026. 113 JPEG-Aufnahmen aus dem Chatbestand als Übersicht gesichte
 | Zusatz | LF5 Schutzmaßnahmen | 38B218F3 |
 
 Nicht jede Buchseite ist als vollständiges Foto vorhanden (z. B. Projektbeschreibungen, Zwischenseiten oder S.105). Die Vollständigkeit bezieht sich bei den Auswahlaufgaben auf alle 150 Aufgabennummern, nicht auf ein vollständiges Digitalisat des Buchs. Handschrift und Bildvarianten nicht überall eindeutig. [Wiederholungszentrale](Wiederholungszentrale.md).
+
+## Dateinamenabgleich 07.12.2026
+113 von 113 aktuell verfügbaren JPEG-Dateinamen sind im Index enthalten. Keine der vorhandenen JPEG-Dateien fehlt im Index. Dies ist ein Dateinamenabgleich, keine erneute vollständige Transkription. Nicht einzeln im Index belegte Seitennummern zwischen 7 und 106: 44, 68, 88, 96; Seite 105 nur angeschnitten. Bei Seiten 23, 35, 40 und 41 teilweise abgeleitete Zuordnung/Ausschnitt beachten. Ob weitere Seiten oder Zwischenseiten im Buch Aufgaben enthalten, ist ohne vollständiges Buch nicht feststellbar. Seiten vor S.7 und nach S.106 sind nicht vollständig nachgewiesen. Die schriftliche Aufgabenkartei ist [hier](Schriftliche_Aufgaben_Lernkartei.md) verlinkt.
