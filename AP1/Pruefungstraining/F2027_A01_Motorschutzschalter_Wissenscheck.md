@@ -1,0 +1,18 @@
+# A1 – Motorschutzschalter F3
+Stand 08.12.2026. Priorität A. Status: Wissenscheck gestellt, Antworten noch offen. Keine Kompetenz als nachgewiesen markieren.
+Grundlage: F27 3090 B1, PDF S.9 und 14; Motortypenschild S.6. 
+## Einstufungsfragen
+1. Wie lauten die fünf Sicherheitsregeln?
+2. Welche Aufgabe hat ein Motorschutzschalter?
+3. Welche zwei Auslösemechanismen besitzt er und wie funktionieren sie?
+4. Unterschied Motorschutzschalter und Leitungsschutzschalter?
+5. Auf welchen Strom wird ein Motorschutzschalter beim Direktanlauf normalerweise eingestellt?
+6. Wozu dienen Hilfskontakte am Motorschutzschalter?
+7. Was passiert bei Außenleiterausfall eines laufenden Drehstrommotors?
+8. Welche wichtigen Informationen stehen im Datenblatt?
+9. M1 Nennstrom 3,25 A, F3 Einstellbereich 2,2–3,2 A: Was fällt auf und wie damit umgehen? Tatsächliche Geräte und IHK-Klarstellung mit Ausbilder prüfen, keine eigenmächtigen Änderungen.
+## Danach
+Aufbau, Funktion, Schaltzeichen, Anschlüsse, Auslösung, Kennlinien, Phasenausfall, Datenblatt des konkreten Geräts, Dimensionierung, SPS-Anbindung, Besichtigung, Prüfung, Fehlersuche, Fachgespräch, Merksätze. Nur Lücken ausführlich erklären, sichere Inhalte kurz bestätigen.
+## Lernfortschritt
+Antworten, Fehler, Korrekturen und Wiederholungsbedarf noch offen.
+Verbindlicher Plan: [Januar-Lernplan](F2027_LERNPLAN_BIS_31_JANUAR.md). Februar ausschließlich selbstständige Wiederholung.
