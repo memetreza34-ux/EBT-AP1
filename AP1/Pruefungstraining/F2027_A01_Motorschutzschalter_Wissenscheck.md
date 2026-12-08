@@ -91,3 +91,6 @@ Nutzer nennt Schutzaufgabe (Leitung vs. Motor), feste thermische Auslösung beim
 
 ## Abschlussfrage 1 – Nachfrage
 Thermische Prüfstromfaktoren nicht frei abrufbar. Wiederholungspunkt offen: MSS typisch 1,05/1,2 × Ir, LS 1,13/1,45 × In unter jeweiligen normierten Prüfbedingungen. Nicht als beherrscht bewerten; später erneut ohne Vorlage abfragen. Nächste Abschlussfrage: Motor 3,25 A, MSS 2,5–4 A, magnetische Nenn-Auslöseschwelle fest 62 A, Anlaufstrom sechsfach. Einstellwert, Anlaufstrom und Begründung der Anlaufverträglichkeit (Anlaufdauer/Kennlinie beachten).
+
+## Wiederholung – Zweck thermischer Prüfstromfaktoren
+Nutzer fragt nach Zweck der Zahlen. Beispiel Ir=10 A: MSS 1,05 × Ir=10,5 A Nichtauslösung 2 h, 1,2 × Ir=12 A Auslösung innerhalb 2 h; LS B10 1,13 × In=11,3 A Nichtauslösung 1 h, 1,45 × In=14,5 A Auslösung innerhalb 1 h. Jeweilige normierte Prüfbedingungen und Vorbelastung beachten. Faktoren dienen dem Nachweis des thermischen Auslöseverhaltens, keine sofortigen Auslöseschwellen und keine garantierten exakten Auslösezeiten im Betrieb. Freier Abruf weiterhin offen.
