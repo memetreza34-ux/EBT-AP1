@@ -16,3 +16,6 @@ Aufbau, Funktion, Schaltzeichen, Anschlüsse, Auslösung, Kennlinien, Phasenausf
 ## Lernfortschritt
 Antworten, Fehler, Korrekturen und Wiederholungsbedarf noch offen.
 Verbindlicher Plan: [Januar-Lernplan](F2027_LERNPLAN_BIS_31_JANUAR.md). Februar ausschließlich selbstständige Wiederholung.
+
+## Antwort 1 – 08.12.2026
+Nutzer nennt (Rechtschreibung normalisiert) Freischalten, gegen Wiedereinschalten sichern, Spannungsfreiheit feststellen, erden und kurzschließen, benachbarte unter Spannung stehende Teile abdecken oder abschranken. Alle fünf in korrekter Reihenfolge. Interne Bewertung 5/5, grün für Aufzählung; praktische Anwendung noch zu überprüfen. Nächste Frage: Aufgabe Motorschutzschalter.
