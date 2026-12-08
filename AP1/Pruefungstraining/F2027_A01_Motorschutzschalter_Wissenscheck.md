@@ -103,3 +103,6 @@ Nutzer nennt 3,25 A, Rechnung 6 × 3,25 A (Ergebnis ergänzt: 19,5 A), höhere u
 
 ## Abschlussfrage 3 – Auslöseklasse
 Nutzer erklärt frei korrekt: CLASS 10 A beschreibt thermisches Auslöseverhalten, Prüfstrom 7,2 × Ir, Auslösezeit >2 bis höchstens 10 s; eigenes korrektes Rechenbeispiel Ir=1 A, Prüfstrom 7,2 A. 3/3, Wissenslücke geschlossen. Ergänzung: kalter Ausgangszustand und normierte Prüfbedingungen. Nächste Abschlussfrage: Selektivität bei vorgeschalteter Sicherung und MSS, fiktive Selektivitätsgrenze 4 kA, prospektiver Kurzschlussstrom 5 kA. Tatsächlicher Koordinationsnachweis offen.
+
+## Abschlussfrage 4 – Selektivität
+Nutzer erkennt Teilselektivität bis 4 kA, bei 5 kA nicht mehr garantiert; nennt MSS und vorgeschaltetes Schutzgerät als mögliche Auslöser und Ziel der Abschaltung nur eines betroffenen Anlagenteils. 3/3 für Grundverständnis, ursprüngliche Wissenslücke geschlossen. Präzisierung: beide können auslösen; die konkrete Auslösung hängt von der Gerätekoordination ab. Tatsächlicher Koordinationsnachweis weiterhin offen. Nächste Abschlussfrage: Icu/Ics, Ue/Ui/Uimp frei erklären und Ui von Isolationsmessspannung unterscheiden.
