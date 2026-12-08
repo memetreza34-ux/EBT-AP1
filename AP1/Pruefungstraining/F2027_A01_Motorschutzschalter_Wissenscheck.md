@@ -82,3 +82,6 @@ Ue Bemessungsbetriebsspannung, Ui Bemessungsisolationsspannung (Bezugswert für 
 
 ## Vertiefungstest 6 – Ue/Ui/Uimp
 Nutzer erkennt korrekt, dass Ui=690 V keinen Dauerbetrieb bei 690 V rechtfertigt, wenn Ue=400 V angegeben ist. Irrtum: Ui als maximale Prüfspannung der Isolationswiderstandsmessung interpretiert. Korrektur: Ui Bezugswert für Isolationskoordination, keine unmittelbare Vorgabe der Messspannung. Bei üblichen 400-V-Stromkreisen in der Regel 500 V DC für Isolationswiderstandsmessung, konkrete Prüfvorgaben und angeschlossene Betriebsmittel beachten. Bewertung gelb. Nächste Kontrollfrage: Uimp=6 kV bedeutet zulässige Dauerbetriebsspannung, Messspannung oder genormte kurzzeitige Spannungsimpulse? Praktische Messung nicht durchgeführt.
+
+## Uimp – Kontrollfrage
+Antwort C korrekt: Bemessungsstoßspannungsfestigkeit für genormte kurzzeitige Spannungsimpulse. Ui als Prüfspannung zuvor verwechselt, daher im freien Abruf nochmals überprüfen. Wesentliche MSS-Themen behandelt; abschließender freier Wissensabruf vor Themenwechsel: zuerst Unterschied MSS/LS inklusive Einstellbarkeit und thermischen Prüfströmen, anschließend Anlauf, Auslöseklasse, Selektivität, Datenblatt und F3-Signal nach Bedarf. Tatsächlicher Gerätetyp und praktische Prüfung weiterhin offen; Kapitel noch nicht als vollständig beherrscht markieren.
