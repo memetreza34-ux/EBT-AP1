@@ -28,3 +28,6 @@ Nutzer erkennt Einstellrad des MSS und festen Nennstrom beim LS; nimmt an, dass 
 
 ## Antwort 5 – 08.12.2026
 Nutzer vermutet höheren Einstellstrom wegen höherem Einschaltstrom; sonst unsicher. Bewertung: rot für Einstellung, Anlaufstrom als solcher richtig erkannt. Korrektur: bei Direktanlauf MSS im Außenleiter auf Motornennstrom laut Typenschild für tatsächliche Betriebsverschaltung einstellen, nicht wegen Anlaufstrom erhöhen. Thermische Auslösung zeitverzögert; magnetische Schwelle und Anlaufverträglichkeit anhand Gerätekennlinie/Herstellerangaben prüfen. Zu hohe Einstellung gefährdet Überlastschutz. AP1 M1 3,25 A vs F3 2,2–3,2 A: mit Ausbilder klären, nicht eigenmächtig einstellen/ändern. Wiederholungsbedarf: Nennstrom vs Anlaufstrom, Auslösekennlinie. Nächste Frage 6: Hilfskontakte am MSS.
+
+## Antwort 6
+Nutzer erklärt zutreffend die Rückmeldung des Ein-/Aus-Zustands an SPS und mögliche Ansteuerung einer Meldeleuchte. Bewertung: grün für Grundfunktion. Ergänzung: gewöhnliche Hilfskontakte melden Schaltstellung; spezielle Störmeldekontakte können schutzbedingte Auslösung von manuellem Ausschalten unterscheiden, je nach Gerät. Konkrete AP1: F3 an E13, Störungsverarbeitung über SPS und P2. Konkrete Kontaktart anhand Plan/Datenblatt prüfen. Nächste Frage 7: Phasenausfall bei laufendem Drehstrommotor.
