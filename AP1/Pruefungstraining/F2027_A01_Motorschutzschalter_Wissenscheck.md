@@ -88,3 +88,6 @@ Antwort C korrekt: Bemessungsstoßspannungsfestigkeit für genormte kurzzeitige 
 
 ## Abschlussfrage 1 – MSS vs. LS
 Nutzer nennt Schutzaufgabe (Leitung vs. Motor), feste thermische Auslösung beim üblichen LS vs. einstellbaren thermischen Überlastschutz beim MSS sowie beschleunigte Auslösung bei Phasenausfall korrekt. Präzisierung: Phasenausfallempfindlichkeit bei entsprechend ausgeführten MSS. Thermische Prüfstromfaktoren nicht genannt. Zwischenbewertung 3/4; gezielte Nachfrage ohne vorweggenommene Lösung: jeweilige Faktoren für Nichtauslösung und Auslösung unter normierten Bedingungen bei MSS und LS. Kapitel noch offen.
+
+## Abschlussfrage 1 – Nachfrage
+Thermische Prüfstromfaktoren nicht frei abrufbar. Wiederholungspunkt offen: MSS typisch 1,05/1,2 × Ir, LS 1,13/1,45 × In unter jeweiligen normierten Prüfbedingungen. Nicht als beherrscht bewerten; später erneut ohne Vorlage abfragen. Nächste Abschlussfrage: Motor 3,25 A, MSS 2,5–4 A, magnetische Nenn-Auslöseschwelle fest 62 A, Anlaufstrom sechsfach. Einstellwert, Anlaufstrom und Begründung der Anlaufverträglichkeit (Anlaufdauer/Kennlinie beachten).
