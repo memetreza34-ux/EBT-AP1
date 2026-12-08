@@ -100,3 +100,6 @@ Nutzer vermutet Auslösung exakt ab 1,06 (MSS) bzw. 1,14 (LS) bis 1,2 bzw. 1,45.
 
 ## Abschlussfrage 2 – Motoranlauf
 Nutzer nennt 3,25 A, Rechnung 6 × 3,25 A (Ergebnis ergänzt: 19,5 A), höhere und beim Beispielgerät feste magnetische Schwelle sowie verzögerte Bimetallerwärmung korrekt. 3/3 für Verständnis und Rechenansatz. Ergänzung: bei zu langer Anlaufzeit thermische Auslösung möglich, Kennlinie beachten; feste magnetische Schwelle nicht pauschal für alle Geräte. Wissenslücke zum Motoranlauf geschlossen im theoretischen Übungsbeispiel. Nächste Abschlussfrage: CLASS 10 A genau erklären (Prüfstromfaktor und Zeitintervall), Ir=3,25 A. Thermische Prüfstromfaktoren weiterhin Wiederholungspunkt.
+
+## Abschlussfrage 3 – Auslöseklasse
+Nutzer erklärt frei korrekt: CLASS 10 A beschreibt thermisches Auslöseverhalten, Prüfstrom 7,2 × Ir, Auslösezeit >2 bis höchstens 10 s; eigenes korrektes Rechenbeispiel Ir=1 A, Prüfstrom 7,2 A. 3/3, Wissenslücke geschlossen. Ergänzung: kalter Ausgangszustand und normierte Prüfbedingungen. Nächste Abschlussfrage: Selektivität bei vorgeschalteter Sicherung und MSS, fiktive Selektivitätsgrenze 4 kA, prospektiver Kurzschlussstrom 5 kA. Tatsächlicher Koordinationsnachweis offen.
