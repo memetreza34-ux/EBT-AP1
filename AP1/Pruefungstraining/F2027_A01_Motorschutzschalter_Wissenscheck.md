@@ -112,3 +112,8 @@ Icu, Ics, Ue, Ui im Grundprinzip richtig erklärt; Ics weitere Betriebsfähigkei
 
 ## Abschlussfrage 5 – Zusatzfrage
 Nutzer erkennt korrekt: Ui ist Bezugswert und schreibt keine 690 V Messspannung vor. Konkrete Prüfspannung nicht genannt; Vermutung beliebig höher/niedriger nach Hersteller korrigiert: anzuwendende Prüfnorm und angeschlossene Betriebsmittel bestimmen das Vorgehen. Üblicher 400-V-Stromkreis: 500 V DC; nach DIN VDE 0100-600 grundsätzlich mindestens 1 MΩ, Ausnahmen und andere anlagenspezifische Normen beachten. Quelle: https://www.weka.de/elektrosicherheit/erstpruefung-nach-din-vde-0100-600/ ; https://www.umwelt-online.de/regelwerk/arbeitss/uvv/i200/203_072_17.htm . Bewertung teilweise richtig, Prüfspannung als Wiederholungspunkt. Nächste Abschlussfrage 6: F3 löst aus, E13 und Hilfskontaktzustand, alternative Ursache bei E13=0. Praktische Durchführung weiterhin offen.
+
+## Abschlussfrage 6 – F3 Signalweg
+Nutzer nennt Schließer offen bei Auslösung, E13=0, Drahtbruch als alternative Ursache. 3/3. Präzisierung: zuvor geschlossener Kontakt öffnet sich. 
+## Kapitelbilanz 08.12.2026
+Sechs Hauptabschlussfragen 19,5/21 = rund 93 % (eigene Lernbewertung, Zusatzfragen nicht eingerechnet, kein IHK-Maßstab). Theorieblock weitgehend abgeschlossen; Wiederholungspunkte: thermische Prüfstromfaktoren und Isolationsprüfspannung, fachsprachliche Präzision Ics/Uimp. Praktische Durchführung, realer Gerätetyp, Auswahlabweichung F3/M1 und tatsächliche Koordination nicht geklärt. Terminstand qualitativ im Plan, Woche 1 Tag 2, tatsächliche Lernzeit nicht erfasst. Nächster Block Q1 Leistungsschütz mit kurzem Wissenscheck; übrige Wochenziele bleiben.
