@@ -22,3 +22,6 @@ Nutzer nennt (Rechtschreibung normalisiert) Freischalten, gegen Wiedereinschalte
 
 ## Antworten 2 und 3 – 08.12.2026
 Nutzer nennt Überlast- und Kurzschlussschutz, elektromagnetische Spule/Anker für Kurzschluss und thermisches Bimetall für Überlast, erwähnt Phasenausfall (Begriff unklar). Schutzaufgabe korrekt; Auslöseprinzip weitgehend korrekt. Ergänzung: Bimetall erwärmt/verformt sich und löst zeitverzögert aus, Magnetkraft betätigt Auslösung bei hohem Strom; Phasenausfallempfindlichkeit je Bauart, unterschiedliche Bimetallerwärmung. Frage 7 prüft Phasenausfall separat. Nächste Frage 4: Unterschied MSS/LS.
+
+## Antwort 4 – 08.12.2026
+Nutzer erkennt Einstellrad des MSS und festen Nennstrom beim LS; nimmt an, dass thermische und magnetische Auslösung gemeinsam angepasst werden und dadurch Selektivität entsteht. Bewertung: teilweise richtig (gelb). Korrektur: MSS primär Motorschutz, LS primär Leitungsschutz; thermischer Überlastauslöser beim typischen MSS einstellbar, magnetischer Kurzschlussauslöser häufig fest (konkretes Datenblatt maßgebend); MSS häufig phasenausfallempfindlich. Selektivität entsteht nicht automatisch durch Einstellrad, sondern durch Koordination der Schutzgeräte anhand Kennlinien/Herstellerangaben. Wiederholungsbedarf: Einstellrad, magnetischer Auslöser, Selektivität. Nächste Frage 5: Einstellung bei Direktanlauf.
