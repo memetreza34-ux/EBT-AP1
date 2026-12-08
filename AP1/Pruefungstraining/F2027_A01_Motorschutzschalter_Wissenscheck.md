@@ -19,3 +19,6 @@ Verbindlicher Plan: [Januar-Lernplan](F2027_LERNPLAN_BIS_31_JANUAR.md). Februar 
 
 ## Antwort 1 – 08.12.2026
 Nutzer nennt (Rechtschreibung normalisiert) Freischalten, gegen Wiedereinschalten sichern, Spannungsfreiheit feststellen, erden und kurzschließen, benachbarte unter Spannung stehende Teile abdecken oder abschranken. Alle fünf in korrekter Reihenfolge. Interne Bewertung 5/5, grün für Aufzählung; praktische Anwendung noch zu überprüfen. Nächste Frage: Aufgabe Motorschutzschalter.
+
+## Antworten 2 und 3 – 08.12.2026
+Nutzer nennt Überlast- und Kurzschlussschutz, elektromagnetische Spule/Anker für Kurzschluss und thermisches Bimetall für Überlast, erwähnt Phasenausfall (Begriff unklar). Schutzaufgabe korrekt; Auslöseprinzip weitgehend korrekt. Ergänzung: Bimetall erwärmt/verformt sich und löst zeitverzögert aus, Magnetkraft betätigt Auslösung bei hohem Strom; Phasenausfallempfindlichkeit je Bauart, unterschiedliche Bimetallerwärmung. Frage 7 prüft Phasenausfall separat. Nächste Frage 4: Unterschied MSS/LS.
