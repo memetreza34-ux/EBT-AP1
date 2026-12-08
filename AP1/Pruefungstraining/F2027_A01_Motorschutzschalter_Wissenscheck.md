@@ -106,3 +106,6 @@ Nutzer erklärt frei korrekt: CLASS 10 A beschreibt thermisches Auslöseverhalte
 
 ## Abschlussfrage 4 – Selektivität
 Nutzer erkennt Teilselektivität bis 4 kA, bei 5 kA nicht mehr garantiert; nennt MSS und vorgeschaltetes Schutzgerät als mögliche Auslöser und Ziel der Abschaltung nur eines betroffenen Anlagenteils. 3/3 für Grundverständnis, ursprüngliche Wissenslücke geschlossen. Präzisierung: beide können auslösen; die konkrete Auslösung hängt von der Gerätekoordination ab. Tatsächlicher Koordinationsnachweis weiterhin offen. Nächste Abschlussfrage: Icu/Ics, Ue/Ui/Uimp frei erklären und Ui von Isolationsmessspannung unterscheiden.
+
+## Abschlussfrage 5 – Datenblatt
+Icu, Ics, Ue, Ui im Grundprinzip richtig erklärt; Ics weitere Betriebsfähigkeit statt Prüffähigkeit. Uimp teilweise richtig: genormte kurzzeitige Spannungsimpulse, oberhalb Bemessungswert keine daraus ableitbare Garantie, nicht automatisch unmittelbare Zerstörung. 4,5/5 für fünf Begriffe. Zusatzfrage Ui und Messspannung nicht ausdrücklich beantwortet, daher noch offen: Bedeutet Ui=690 V, dass Isolationswiderstandsmessung mit 690 V erfolgen muss? Gezielte Nachfrage. Tatsächlicher Gerätetyp und praktische Prüfung weiterhin offen.
