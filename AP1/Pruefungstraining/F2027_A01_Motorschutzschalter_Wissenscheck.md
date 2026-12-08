@@ -31,3 +31,6 @@ Nutzer vermutet höheren Einstellstrom wegen höherem Einschaltstrom; sonst unsi
 
 ## Antwort 6
 Nutzer erklärt zutreffend die Rückmeldung des Ein-/Aus-Zustands an SPS und mögliche Ansteuerung einer Meldeleuchte. Bewertung: grün für Grundfunktion. Ergänzung: gewöhnliche Hilfskontakte melden Schaltstellung; spezielle Störmeldekontakte können schutzbedingte Auslösung von manuellem Ausschalten unterscheiden, je nach Gerät. Konkrete AP1: F3 an E13, Störungsverarbeitung über SPS und P2. Konkrete Kontaktart anhand Plan/Datenblatt prüfen. Nächste Frage 7: Phasenausfall bei laufendem Drehstrommotor.
+
+## Antwort 7
+Nutzer erklärt: laufender Motor läuft weiter, zwei verbleibende Außenleiter werden stärker belastet/erwärmen sich, MSS erkennt ungleiche Erwärmung und löst durch Phasenausfallempfindlichkeit schneller aus. Bewertung: grün für Grundprinzip. Präzisierung: Motor kann abhängig von Last weiterlaufen oder stehen bleiben; Strom steigt typischerweise unter Last, Drehmoment sinkt; bei phasenausfallempfindlichem Bimetall-MSS beschleunigte Auslösung durch unterschiedliche Bimetallerwärmung. Stillstehender Motor läuft normalerweise nicht selbstständig an. Nächste Frage 8: Datenblattangaben.
