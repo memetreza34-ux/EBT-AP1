@@ -85,3 +85,6 @@ Nutzer erkennt korrekt, dass Ui=690 V keinen Dauerbetrieb bei 690 V rechtfertigt
 
 ## Uimp – Kontrollfrage
 Antwort C korrekt: Bemessungsstoßspannungsfestigkeit für genormte kurzzeitige Spannungsimpulse. Ui als Prüfspannung zuvor verwechselt, daher im freien Abruf nochmals überprüfen. Wesentliche MSS-Themen behandelt; abschließender freier Wissensabruf vor Themenwechsel: zuerst Unterschied MSS/LS inklusive Einstellbarkeit und thermischen Prüfströmen, anschließend Anlauf, Auslöseklasse, Selektivität, Datenblatt und F3-Signal nach Bedarf. Tatsächlicher Gerätetyp und praktische Prüfung weiterhin offen; Kapitel noch nicht als vollständig beherrscht markieren.
+
+## Abschlussfrage 1 – MSS vs. LS
+Nutzer nennt Schutzaufgabe (Leitung vs. Motor), feste thermische Auslösung beim üblichen LS vs. einstellbaren thermischen Überlastschutz beim MSS sowie beschleunigte Auslösung bei Phasenausfall korrekt. Präzisierung: Phasenausfallempfindlichkeit bei entsprechend ausgeführten MSS. Thermische Prüfstromfaktoren nicht genannt. Zwischenbewertung 3/4; gezielte Nachfrage ohne vorweggenommene Lösung: jeweilige Faktoren für Nichtauslösung und Auslösung unter normierten Bedingungen bei MSS und LS. Kapitel noch offen.
