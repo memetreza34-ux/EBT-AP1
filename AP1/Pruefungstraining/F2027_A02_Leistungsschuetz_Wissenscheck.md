@@ -22,3 +22,6 @@ Nutzer erkennt AC-1 (Heizung, geringe Induktivität) und AC-3 (normaler Motor) i
 
 ## Kontrollfrage 6.1 – AC-3/AC-4
 Nutzer erklärt höhere Ströme beim Schalten, Lichtbogen und Kontaktverschleiß korrekt. Sehr gut; entscheidender Unterschied AC-4 schaltet auch hohe Motorströme ab, AC-3 normalerweise Betriebsstrom. Verständnis gesichert, Kategorien AC-1/AC-2 später frei abrufen. Nächste Frage 7: Bemessungsbetriebsstrom abhängig von Gebrauchskategorie; fiktives Datenblatt AC-1 25 A, AC-3 9 A bei 400 V; Motor 12 A im normalen Direktanlauf, Eignung hinsichtlich Betriebsstrom. Tatsächlicher Gerätetyp unbekannt. Lernzeit nicht gemessen.
+
+## Frage 7 – Dimensionierung
+Nutzer erkennt korrekt, dass 12 A den AC-3-Bemessungsbetriebsstrom 9 A überschreiten, und erklärt höheren AC-1-Wert durch geringere Anlaufstrombeanspruchung. 2/2, sehr gut im Grundprinzip. Ergänzt: geringere induktive Schaltbeanspruchung bei AC-1, passende Gebrauchskategorie und Spannung berücksichtigen. Nächste Frage 8: Spulenbemessungssteuerspeisespannung Uc, 24 V DC gegenüber 230 V AC, Unterscheidung von Ue. Fiktive Werte, tatsächlicher Q1-Typ noch unbekannt. Lernzeit nicht gemessen.
