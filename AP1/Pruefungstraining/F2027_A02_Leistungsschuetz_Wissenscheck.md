@@ -13,3 +13,6 @@ Nutzer nennt Spannungsspitze beim Abschalten, parallel zur Spule geschalteten Va
 
 ## Frage 4 – Freilaufdiode
 Nutzer erklärt Lenzsche Regel, Stromkreislauf aus Spule und Diode und Abbau der magnetischen Energie durch Wärme richtig. Ergänzung: Kathode an Plus, Anode an Minus, im Normalbetrieb sperrt Diode zur Vermeidung eines Kurzschlusses; beim Abschalten kehrt sich die Spulenspannung um, ursprüngliche Stromrichtung durch Spule bleibt zunächst erhalten, Diode leitet und Strom klingt ab. Geschütztes Betriebsmittel nur teilweise benannt: hauptsächlich ansteuerndes Schaltelement (SPS-Ausgang bzw. Relaiskontakt). Bewertung gut, Schutzaufgabe und Polarität nochmals prüfen. Konkrete Ausgangsbeschaltung und tatsächliches Schutzglied noch nicht bestätigt. Nächste Frage: Haupt-/Hilfskontakte und Spulenanschlüsse Q1.
+
+## Frage 5 – Anschlussbezeichnungen
+Nutzer nennt A1/A2 Spule, 1–2/3–4/5–6 Hauptkontakte, gewöhnliche Hilfskontakte mit Endziffern 1/2 Öffner und 3/4 Schließer korrekt. 4/4, sehr gut. Präzisierung: Nummerierungsregel im Kontext üblicher Schützkontakte, nicht pauschal für alle Geräte; Kontaktbelastbarkeit nach Datenblatt. Nächste Frage 6: Gebrauchskategorien AC-1, AC-3, AC-4 und Auswahl für normalen Direktanlauf eines Kurzschlussläufermotors. Tatsächlicher Q1-Typ noch unbekannt. Lerntempo qualitativ gut, Minuten nicht erfasst.
