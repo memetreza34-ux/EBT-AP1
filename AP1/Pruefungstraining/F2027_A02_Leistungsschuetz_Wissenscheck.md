@@ -25,3 +25,6 @@ Nutzer erklärt höhere Ströme beim Schalten, Lichtbogen und Kontaktverschleiß
 
 ## Frage 7 – Dimensionierung
 Nutzer erkennt korrekt, dass 12 A den AC-3-Bemessungsbetriebsstrom 9 A überschreiten, und erklärt höheren AC-1-Wert durch geringere Anlaufstrombeanspruchung. 2/2, sehr gut im Grundprinzip. Ergänzt: geringere induktive Schaltbeanspruchung bei AC-1, passende Gebrauchskategorie und Spannung berücksichtigen. Nächste Frage 8: Spulenbemessungssteuerspeisespannung Uc, 24 V DC gegenüber 230 V AC, Unterscheidung von Ue. Fiktive Werte, tatsächlicher Q1-Typ noch unbekannt. Lernzeit nicht gemessen.
+
+## Frage 8 – Spulenspannung
+Nutzer erkennt Uc als Steuerspannung, Ue als Betriebsspannung des Hauptstromkreises und fehlende Eignung einer 230-V-AC-Spule für 24 V DC. 3/3 für Kernaussagen. Präzisierung: 230-V-AC-Spule zieht an 24 V DC normalerweise nicht an; Beschädigung der SPS insbesondere bei unzulässiger Fremdspannung am Ausgang. Eignung der Spule nach Spannungsart und Herstellerdaten prüfen. Nächste Frage 9: Schutzaufgabe MSS gegenüber Schütz und Verhalten bei verschweißtem Hauptkontakt. Tatsächlicher Q1-Typ noch unbekannt. Lernzeit nicht gemessen.
