@@ -67,3 +67,6 @@ Nutzer erkennt, dass alle vorgelegten Auswahlwerte im zulässigen Bereich liegen
 
 ## Abschlussfrage 1 – Freilaufdiode
 Nutzer nennt Parallelschaltung, Sperren im Normalbetrieb und Leiten beim Abschalten mit Freilaufstromkreis sowie Schutz des SPS-Ausgangs korrekt. Polarität nicht genannt: Kathode an Plus, Anode an Minus (bei gewöhnlicher DC-Freilaufdiode). 2,5/3 Punkte, Funktionsprinzip sicher, Polarität kurz wiederholen. Nächste Abschlussfrage: AC-1, AC-2, AC-3, AC-4 und Auswahl für M1. Tatsächlicher Q1-Typ weiterhin unbekannt, Lernzeit nicht gemessen.
+
+## Abschlussfrage 2 – Gebrauchskategorien
+Nutzer bat um Motordaten statt vorweggenommener Lösung. Wählt AC-3 für M1 korrekt; Begründung ergänzt: normaler Anlauf und Ausschalten laufender Kurzschlussläufermotoren. Kategorien wurden zuvor versehentlich als Lösung angezeigt, deshalb kein unabhängiger Nachweis des freien Abrufs aller vier Kategorien. Künftig bei Wissenschecks nur Aufgabendaten, keine Lösung vor Nutzerantwort. Nächste Frage: AC-1, AC-2 und AC-4 frei erklären. Tatsächlicher Q1-Typ weiterhin offen, Lernminuten nicht erfasst.
