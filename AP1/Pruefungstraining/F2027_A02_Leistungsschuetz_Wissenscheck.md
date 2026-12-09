@@ -58,3 +58,6 @@ Nutzer erkennt zusätzliche Absicherung bei Versagen der elektrischen Verriegelu
 
 ## Frage 14 – Ie und Ith
 Nutzer erkennt Ie als Bemessungsstrom im Ansatz, verwechselt Ith mit Anlaufstrom. Teilweise richtig. Ie = Bemessungsbetriebsstrom bei festgelegter Betriebsspannung, Gebrauchskategorie und Betriebsbedingungen; nicht Spulenhaltestrom. Ith = konventioneller thermischer Strom in freier Luft, Prüfwert zur Erwärmungsprüfung, keine Aussage über zulässiges Schalten von Motorströmen. Beispielwerte Ie AC-3 9 A bei 400 V, Ith 25 A: Motor mit 12 A nicht allein aufgrund Ith geeignet. Quelle: https://www.se.com/de/de/faqs/FA371755/ . Kontrollfrage: Motor 15 A bei 400 V AC-3, Schütz Ie 9 A, Ith 25 A: Eignung und Begründung; Ith und Ie frei erklären. Tatsächlicher Q1-Typ unbekannt. Lernzeit nicht erfasst.
+
+## Kontrollfrage 14.1
+Nutzer erkennt korrekt: 15-A-Motor nicht geeignet bei Ie AC-3=9 A, obwohl Ith=25 A thermisch höher liegt. Bewertung gut, Auswahlprinzip verstanden. Präzisierung: Ith gilt unter festgelegten Prüfbedingungen, keine Zusicherung der Schaltfähigkeit oder Erwärmung in beliebigen Einbaubedingungen. Später freier Begriffsabruf. Nächste Frage 15: Schützauswahl für M1 anhand beispielhafter Daten (400 V AC-3, 3,25 A, 1,5 kW; Spule 24 V DC), fehlende Prüfung der SPS-Ausgangsbelastbarkeit, Schutzkoordination und realer Typ. Lernzeit nicht erfasst.
