@@ -64,3 +64,6 @@ Nutzer erkennt korrekt: 15-A-Motor nicht geeignet bei Ie AC-3=9 A, obwohl Ith=25
 
 ## Frage 15 – Schützauswahl M1
 Nutzer erkennt, dass alle vorgelegten Auswahlwerte im zulässigen Bereich liegen. Grundsätzliche Eignung korrekt: AC-3 bei 400 V, Ie 9 A ≥ 3,25 A, Motorleistung 4 kW ≥ 1,5 kW, Uc 24 V DC. Bewertung sehr gut für Auswahlentscheidung anhand vorgegebener Werte; endgültige Eignung erst nach Prüfung von SPS-Ausgangsbelastbarkeit einschließlich Spulenaufnahme, Schutzgerätekoordination und Einbaubedingungen. Beispielgerät, realer Q1-Typ nicht bestätigt. Nächster Schritt: gezielter Abschlussabruf der Wissenslücken, beginnend mit Freilaufdiode und Polarität; danach Gebrauchskategorien, Ie/Ith, sichere Messung und Anlagenbezug/Datenblatt. Zeitstand 09.12. qualitativ im Wochenplan, tatsächliche Lernminuten nicht erfasst, Praxis offen.
+
+## Abschlussfrage 1 – Freilaufdiode
+Nutzer nennt Parallelschaltung, Sperren im Normalbetrieb und Leiten beim Abschalten mit Freilaufstromkreis sowie Schutz des SPS-Ausgangs korrekt. Polarität nicht genannt: Kathode an Plus, Anode an Minus (bei gewöhnlicher DC-Freilaufdiode). 2,5/3 Punkte, Funktionsprinzip sicher, Polarität kurz wiederholen. Nächste Abschlussfrage: AC-1, AC-2, AC-3, AC-4 und Auswahl für M1. Tatsächlicher Q1-Typ weiterhin unbekannt, Lernzeit nicht gemessen.
