@@ -118,3 +118,8 @@ Foto IMG_32F52295-7514-438D-9495-F53645C71DCD.jpeg.
 
 ## 64 – Anschluss am Stromschieneneinspeiser (09.12.2026)
 Foto IMG_2D94CE54-A34A-48C3-86AE-AAE611146971.jpeg. Eigene Antwort offen. Musterantwort unter Annahme des einphasigen NYM-J 3×1,5 mm²-Anschlusses aus Aufgabe 48: fünf Sicherheitsregeln beachten; Leitung passend ablängen, abmanteln und Adern nach Herstellerangaben abisolieren; L bzw. geschalteten Außenleiter, N und PE an vorgesehenen Klemmen anschließen; festen Sitz kontrollieren, ggf. Zugentlastung befestigen; Gehäuse schließen; erforderliche Prüfungen vor Inbetriebnahme durchführen. Anschlussbelegung und Abisolierlänge nach Hersteller; vor Verschließen der Decke erforderliche Sichtprüfungen sicherstellen. Keine praktische Montagefreigabe. Prüfungsjahr und Seitenzahl nicht sichtbar.
+
+## 65–66 – IP44 und Würgenippel (S.33, 09.12.2026)
+Foto IMG_A36BE743-F96F-4F9D-AD0D-ECC039C9AFC8.jpeg. Handschrift vergrößert geprüft, teilweise sehr blass.
+- 65: Eigene Antwort soweit lesbar richtig. IP44: erste 4 Schutz gegen feste Fremdkörper ab 1 mm und Zugang mit Draht; zweite 4 Schutz gegen Spritzwasser aus allen Richtungen. Merke erste Ziffer Berührungs-/Fremdkörperschutz, zweite Wasserschutz.
+- 66: Eigene Antwort offen. Würgenippel passend zum Außendurchmesser der Leitung wählen, Öffnung nach Herstellerangabe herstellen, Dichtungsmembran muss den unbeschädigten Leitungsmantel dicht umschließen, damit IP44 erhalten bleibt. Bei zu großer Öffnung Dichtwirkung beeinträchtigt. Würgenippel nicht automatisch Zugentlastung. Quellen: https://plica-gmbh.de/de/Offene-Ausfuehrung-17102.html ; https://www.jacob-gmbh.de/produkte/kabeldurchfuehrungssysteme/kabelverschraubungen/kabelverschraubungen-aus-kunststoff/wuergenippel/wuergenippel-1xx-g .
