@@ -49,3 +49,6 @@ Nutzer erklärt Prüfstrom, Spannungsfall, Widerstandsberechnung R=U/I sowie Ver
 
 ## Frage 11 – Selbsthaltung
 Nutzer erklärt zweiten Strompfad durch Hilfsschließer parallel zum START, Unterbrechung beider Pfade durch STOP und programmierte Selbsthaltung in SPS korrekt. 3/3, sehr gut. Ergänzung RS/SR als Beispiel; Sicherheitsfunktionen gesondert betrachten. Nächste Frage 12: elektrische Verriegelung zweier Schütze in einer beispielhaften Wendeschützschaltung, Hilfsöffner und Zweck. Kein tatsächlicher Erweiterungsauftrag bestätigt. Lernzeit nicht gemessen.
+
+## Frage 12 – elektrische Verriegelung, Klarstellung
+Nutzer nennt Außenleiterkurzschluss, Hilfsöffner 11–12 und jeweils den Kontakt des anderen Schützes vor der Spule. Mit parallel meinte er die beiden Steuerstromzweige, nicht den Öffner zur Spule. Richtig: Zweige parallel, innerhalb jedes Zweiges Verriegelungsöffner in Reihe zur Gegenspule. Korrigierte Bewertung 3/3. Nächste Frage: mechanische Verriegelung zusätzlich zur elektrischen Verriegelung. Beispielschaltung, tatsächliche Erweiterung unbekannt.
