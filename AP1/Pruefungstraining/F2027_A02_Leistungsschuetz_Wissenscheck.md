@@ -46,3 +46,6 @@ Multimeter und A1/A2 richtig; Messbereich nicht eindeutig genannt; Spannungsfrei
 
 ## Kontrollfrage 10.3
 Nutzer erklärt Prüfstrom, Spannungsfall, Widerstandsberechnung R=U/I sowie Verfälschung durch Fremdspannung korrekt; Messbereich Ω richtig. 2/2, sehr gut. Vorherigen sicherheitsrelevanten Fehler theoretisch korrigiert; Spannungsfreiheit bei Widerstands-/Durchgangsmessung später erneut frei abfragen und praktisch unter Aufsicht üben. Nächste Frage: Hilfsschließer zur Selbsthaltung bei klassischer Schützsteuerung, Abgrenzung zur SPS. Tatsächlicher Q1-Typ und praktische Durchführung weiterhin offen. Zeitstand qualitativ im Soll, keine erfassten Lernminuten.
+
+## Frage 11 – Selbsthaltung
+Nutzer erklärt zweiten Strompfad durch Hilfsschließer parallel zum START, Unterbrechung beider Pfade durch STOP und programmierte Selbsthaltung in SPS korrekt. 3/3, sehr gut. Ergänzung RS/SR als Beispiel; Sicherheitsfunktionen gesondert betrachten. Nächste Frage 12: elektrische Verriegelung zweier Schütze in einer beispielhaften Wendeschützschaltung, Hilfsöffner und Zweck. Kein tatsächlicher Erweiterungsauftrag bestätigt. Lernzeit nicht gemessen.
