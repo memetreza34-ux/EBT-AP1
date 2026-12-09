@@ -73,3 +73,6 @@ Nutzer bat um Motordaten statt vorweggenommener Lösung. Wählt AC-3 für M1 kor
 
 ## Abschlussfrage 2.1 – übersprungen
 Nutzer möchte weitergehen; AC-1, AC-2 und AC-4 bleiben als freie Abrufpunkte offen, AC-3 für M1 korrekt ausgewählt. Keine Bewertung einer nicht gegebenen Antwort. Abschlussfrage 3: Ie, Ith, Uc, Ue, Ui, Uimp anhand fiktiver Datenblattwerte frei erklären. Keine Lösung vor Nutzerantwort. 
+
+## Abschlussfrage 3 – Datenblattbegriffe
+Nutzer erklärt Ie, Ith, Uc, Ue, Ui im Grundprinzip korrekt. Ie genauer: Bemessungsbetriebsstrom bei festgelegter Gebrauchskategorie, Spannung und Betriebsbedingungen; Ith thermischer Prüfwert. Uimp teilweise richtig, genormte kurzzeitige Spannungsimpulse statt Dauerbetrieb, oberhalb Bemessungswert keine Gewährleistung, nicht zwangsläufig Isolationszerstörung. 5,5/6 (ca. 92 %, interne Bewertung). Ie/Ith im freien Abruf verstanden. Nächste Abschlussfrage: sichere spannungsfreie Spulenprüfung A1/A2 mit Multimeter und Interpretation von OL; keine Lösung vor Antwort. Tatsächlicher Q1-Typ, praktische Durchführung und tatsächliche Lernzeit offen.
