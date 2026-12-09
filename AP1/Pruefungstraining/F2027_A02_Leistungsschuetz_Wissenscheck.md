@@ -70,3 +70,6 @@ Nutzer nennt Parallelschaltung, Sperren im Normalbetrieb und Leiten beim Abschal
 
 ## Abschlussfrage 2 – Gebrauchskategorien
 Nutzer bat um Motordaten statt vorweggenommener Lösung. Wählt AC-3 für M1 korrekt; Begründung ergänzt: normaler Anlauf und Ausschalten laufender Kurzschlussläufermotoren. Kategorien wurden zuvor versehentlich als Lösung angezeigt, deshalb kein unabhängiger Nachweis des freien Abrufs aller vier Kategorien. Künftig bei Wissenschecks nur Aufgabendaten, keine Lösung vor Nutzerantwort. Nächste Frage: AC-1, AC-2 und AC-4 frei erklären. Tatsächlicher Q1-Typ weiterhin offen, Lernminuten nicht erfasst.
+
+## Abschlussfrage 2.1 – übersprungen
+Nutzer möchte weitergehen; AC-1, AC-2 und AC-4 bleiben als freie Abrufpunkte offen, AC-3 für M1 korrekt ausgewählt. Keine Bewertung einer nicht gegebenen Antwort. Abschlussfrage 3: Ie, Ith, Uc, Ue, Ui, Uimp anhand fiktiver Datenblattwerte frei erklären. Keine Lösung vor Nutzerantwort. 
