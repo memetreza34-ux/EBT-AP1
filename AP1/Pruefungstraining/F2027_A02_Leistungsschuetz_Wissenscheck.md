@@ -34,3 +34,6 @@ Nutzer erkennt korrekt, dass Schütz nur schaltet, keinen eigenständigen Überl
 
 ## Kontrollfrage 9.1
 Nutzer lehnt Arbeiten bei nicht sicher spannungsfreier Anlage richtig ab und nennt Austausch des Schützes. Ergänzung: vor Austausch fünf Sicherheitsregeln situationsgerecht anwenden, anschließend erforderliche Prüfungen; Schütz AUS ist kein Spannungsfreiheitsnachweis. Gefährdung erkannt, vollständiges Vorgehen nicht selbstständig genannt. Bewertung gut mit Ergänzungsbedarf. Nächster Wissenscheck: Fehlersuche bei fehlendem Anziehen trotz 24 V an A1/A2. Tatsächlicher Gerätetyp und praktische Prüfung offen; Zeit nur qualitativ beurteilt.
+
+## Frage 10 – Fehlersuche
+Nutzer nennt defekte Spule als mögliche Ursache, richtig, Prüfverfahren noch offen. Weitere Ursachen: mechanisch blockierter Anker, Spannungseinbruch unter Last (falls Messung nicht unter Last erfolgte), falsche Polarität bei polaritätsabhängiger Spule. Kontrollfrage: Wie prüft man eine konventionelle Spulenwicklung im spannungsfreien Zustand, welches Messgerät und welche Aussage bei OL? Herstellerangaben bei elektronischen Spulen beachten. Bewertung teilweise beantwortet. Lernzeit nicht gemessen.
