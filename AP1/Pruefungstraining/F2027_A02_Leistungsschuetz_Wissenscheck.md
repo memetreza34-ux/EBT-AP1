@@ -82,3 +82,6 @@ Nutzer nennt Spannung aus, Multimeter, Ohmbereich und hohen Widerstand bei OL. 3
 
 ## Wiederholung – OL am Multimeter
 Nutzer möchte Erklärungen künftig immer mit konkretem Beispiel. OL bedeutet Messbereichsüberschreitung (Over Limit/Overload, Anzeige herstellerabhängig). Beispiel 1000 Ω im 200-Ω-Bereich ergibt OL, im 2000-Ω-Bereich messbar. Bei konventioneller, spannungsfreier und vom übrigen Kreis getrennter Schützspule kann OL auch im höchsten Bereich auf Wicklungsunterbrechung hinweisen, nachdem Messleitungen/Kontaktierung überprüft wurden. 240 Ω als fiktiver Vergleichswert, kein Sollwert für Q1. 0 Ω bzw. sehr geringer Widerstand ist das Gegenteil von OL; nicht automatisch Defekt ohne Vergleichswert. Lernpräferenz: fachliche Erklärungen stets mit konkretem Beispiel, Aufgabenlösungen erst nach Nutzerantwort. Abschlussfrage 5 bleibt offen.
+
+## Begriff Unterbrechung
+Nutzer fragt, ob Unterbrechung nicht intakt bedeutet. Bei einer konventionellen Spulenwicklung: gerissener Wicklungsdraht unterbricht Strompfad, kein Spulenstrom, kein Anziehen. OL im geeigneten Messbereich nach Ausschluss von Messfehlern Hinweis auf Unterbrechung. Endlicher Widerstand allein kein vollständiger Funktionsnachweis. Ein absichtlich geöffneter Kontakt ist hingegen nicht automatisch defekt. Abschlussfrage 5 bleibt offen.
