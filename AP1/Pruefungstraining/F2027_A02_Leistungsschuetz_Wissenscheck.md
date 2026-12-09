@@ -52,3 +52,6 @@ Nutzer erklärt zweiten Strompfad durch Hilfsschließer parallel zum START, Unte
 
 ## Frage 12 – elektrische Verriegelung, Klarstellung
 Nutzer nennt Außenleiterkurzschluss, Hilfsöffner 11–12 und jeweils den Kontakt des anderen Schützes vor der Spule. Mit parallel meinte er die beiden Steuerstromzweige, nicht den Öffner zur Spule. Richtig: Zweige parallel, innerhalb jedes Zweiges Verriegelungsöffner in Reihe zur Gegenspule. Korrigierte Bewertung 3/3. Nächste Frage: mechanische Verriegelung zusätzlich zur elektrischen Verriegelung. Beispielschaltung, tatsächliche Erweiterung unbekannt.
+
+## Frage 13 – Mechanische Verriegelung
+Nutzer erkennt zusätzliche Absicherung bei Versagen der elektrischen Verriegelung. Bewertung gut. Beispiele: defekter Hilfsöffner, Verdrahtungsfehler, gleichzeitige Ansteuerung. Mechanische Verriegelung verhindert gleichzeitiges Anziehen kompatibler Schütze mechanisch; SPS-Verriegelung verhindert gleichzeitige Ansteuerung softwareseitig. Nicht mit vollständigem Sicherheitsnachweis gleichsetzen. Nächste Frage 14: Datenblatt, Ie vs Ith anhand fiktiver Werte und passende Gebrauchskategorie. Tatsächlicher Q1-Typ unbekannt; Zeit nicht gemessen.
