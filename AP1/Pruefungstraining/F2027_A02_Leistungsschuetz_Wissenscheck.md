@@ -10,3 +10,6 @@ Nutzer erklärt Magnetfeld der Spule, Anziehung und mechanische Betätigung der 
 
 ## Frage 3 – Abschalten
 Nutzer nennt Spannungsspitze beim Abschalten, parallel zur Spule geschalteten Varistor als Schutzglied sowie Rückstellung des Ankers durch Feder. Sehr gut. Ergänzt: Magnetfeld bricht zusammen, Selbstinduktion, Schließer öffnen, Öffner schließen. Geeignetes Schutzglied nach Spulentyp und Hersteller auswählen; tatsächliches Q1-Zubehör nicht bestätigt. Nächste Frage: Freilaufdiode bei 24 V DC, Polarität und Verhalten beim Ein-/Ausschalten. Zeitstand: bisher zügige Antworten, tatsächliche Lernminuten nicht erfasst.
+
+## Frage 4 – Freilaufdiode
+Nutzer erklärt Lenzsche Regel, Stromkreislauf aus Spule und Diode und Abbau der magnetischen Energie durch Wärme richtig. Ergänzung: Kathode an Plus, Anode an Minus, im Normalbetrieb sperrt Diode zur Vermeidung eines Kurzschlusses; beim Abschalten kehrt sich die Spulenspannung um, ursprüngliche Stromrichtung durch Spule bleibt zunächst erhalten, Diode leitet und Strom klingt ab. Geschütztes Betriebsmittel nur teilweise benannt: hauptsächlich ansteuerndes Schaltelement (SPS-Ausgang bzw. Relaiskontakt). Bewertung gut, Schutzaufgabe und Polarität nochmals prüfen. Konkrete Ausgangsbeschaltung und tatsächliches Schutzglied noch nicht bestätigt. Nächste Frage: Haupt-/Hilfskontakte und Spulenanschlüsse Q1.
