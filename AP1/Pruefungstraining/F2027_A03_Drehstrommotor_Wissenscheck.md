@@ -25,3 +25,13 @@ Einfache Erklärung:
 - Das umlaufende Magnetfeld des Stators durchsetzt den Rotor und induziert Spannung bzw. Strom in dessen kurzgeschlossenen Leiterstäben.
 - Der Rotorstrom erzeugt ein eigenes Magnetfeld. Die magnetische Wechselwirkung mit dem Stator-Drehfeld erzeugt Drehmoment und setzt den Rotor samt Welle in Bewegung.
 Merksatz: Außen erzeugt der Stator das Drehfeld; innen wird im Rotor Strom induziert, wodurch Drehmoment entsteht. Im Rotor sitzt kein gewöhnlicher Dauermagnet.
+
+
+## Vertiefung: Woher kommt der Rotorstrom? Eisenkern vs. Rotorstäbe
+
+- L1/L2/L3 speisen nur die Statorwicklungen. Es gibt keine direkte elektrische Zuleitung zum Käfigläufer.
+- Der Stator-Drehfluss bewegt sich relativ zu den Rotorstäben. Diese Änderung des magnetischen Flusses induziert eine Spannung in den leitenden Rotorstäben (Faradaysches Induktionsgesetz).
+- Die Rotorstäbe sind durch Kurzschlussringe an beiden Enden elektrisch verbunden. Dadurch entsteht ein geschlossener Stromkreis, in dem Rotorstrom fließen kann.
+- Der Rotor-Eisenkern aus lamelliertem Elektroblech führt/bündelt den magnetischen Fluss und unterstützt die magnetische Kopplung. Er ist nicht der vorgesehene Strompfad des Käfigläuferstroms.
+- Merksatz: Eisenkern führt den magnetischen Fluss; Rotorstäbe und Kurzschlussringe führen den induzierten Rotorstrom.
+- Induktion tritt auf, weil das Stator-Drehfeld sich relativ zu den Rotorstäben bewegt. Bei Stillstand des Rotors ist diese Relativbewegung besonders groß; im Betrieb bleibt wegen des Schlupfs eine kleinere Relativbewegung bestehen.
