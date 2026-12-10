@@ -73,3 +73,15 @@ Präzisierung zur Vorstellung des Lernenden:
 - Elektrische Energie wird im Motor in mechanische Energie an der Welle umgewandelt; ein Teil geht als Verluste (u. a. Wärme) verloren.
 - Der mechanische Verbraucher ist z. B. das Sägeblatt bzw. die Maschine, die über die Welle angetrieben wird. Es ist nicht der elektrische Verbraucher im Rotorstromkreis.
 - Merksatz: Rotorstäbe/Kurzschlussringe bilden den induzierten elektrischen Stromkreis; die Last an der Welle nimmt die mechanische Leistung auf.
+
+
+## Verständnis: Wie wird der Rotor magnetisch und wer treibt wen an?
+
+- Im Rotor wird durch das Stator-Drehfeld Spannung in den leitenden Rotorstäben induziert.
+- Weil die Rotorstäbe durch Kurzschlussringe geschlossen sind, fließt Rotorstrom.
+- Jeder stromdurchflossene Leiter erzeugt ein Magnetfeld. Die Rotorströme erzeugen daher ein resultierendes Rotor-Magnetfeld.
+- Das Rotorfeld ist kein Dauermagnetfeld eines Permanentmagneten; es entsteht durch den induzierten Strom.
+- Das Rotor-Magnetfeld wechselwirkt mit dem Stator-Drehfeld. Daraus entsteht Drehmoment, das den Rotor und die mit ihm verbundene Welle antreibt.
+- Die Säge bzw. das Sägeblatt ist über die Welle mechanisch gekoppelt und dreht mit.
+- Rollen klar trennen: Stator = feststehend und erzeugt das Drehfeld; Rotor = dreht und setzt die elektromagnetische Wirkung in mechanische Drehbewegung um. Der Stator ist nicht bloß eine Halterung.
+- Der Rotor läuft im Motorbetrieb etwas langsamer als das Stator-Drehfeld (Schlupf); er kann das Drehfeld nicht dauerhaft exakt einholen, sonst würde keine Spannung mehr induziert.
