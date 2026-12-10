@@ -136,3 +136,15 @@ Prüfungsantwort: Drei Außenleiter speisen drei räumlich versetzte Statorwickl
 - Asynchronmotor mit Käfigläufer: Das Rotor-Magnetfeld entsteht erst durch induzierten Rotorstrom. Dafür ist Relativbewegung zwischen Drehfeld und Rotor nötig; im Motorbetrieb läuft der Rotor daher etwas langsamer als das Drehfeld (Schlupf > 0).
 - Nicht verwechseln: „Synchronmotor = immer Dauermagnet“ ist falsch. Dauermagnete sind eine häufige Bauart, aber keine Voraussetzung für jeden Synchronmotor.
 - Merksatz: Synchronmotor – Rotorfeld ist vorhanden/erregt und läuft synchron mit dem Drehfeld. Asynchronmotor – Rotorfeld wird induziert und benötigt Schlupf.
+
+
+## Typenschild M1 – erster Wissenscheck
+
+Antwort des Lernenden:
+- 400 V Δ = Bemessungsspannung bei Dreieckschaltung – richtig.
+- 3,25 A = Bemessungsstrom – richtig.
+- 1,5 kW = mechanische Bemessungsleistung / abgegebene Nennleistung an der Welle – richtig.
+- 2.860 min⁻¹ = Nenndrehzahl – richtig.
+- 50 Hz = Netzfrequenz; bei Wechselstrom 50 Perioden je Sekunde – richtig (umgangssprachlich „Schwingungen“).
+- cos φ = 0,85 = Leistungsfaktor – richtige Grundidee; nicht mit dem Phasenverschiebungswinkel φ verwechseln. φ ist der Winkel zwischen Spannung und Strom; cos φ ist dessen Kosinus.
+Bewertung: 5 Angaben sicher richtig, cos φ teilweise richtig; Begriff Leistungsfaktor präzisieren.
