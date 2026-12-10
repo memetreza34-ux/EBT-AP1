@@ -104,3 +104,14 @@ Präzisierung:
 - Nur das resultierende Magnetfeld (Drehfeld), das durch die drei phasenverschobenen Wicklungsströme entsteht, wandert rund um den Stator.
 - Der Rotor ist dagegen ein mechanisches Bauteil: Er dreht sich tatsächlich im Inneren des feststehenden Stators.
 - Merksatz: Stator steht still, sein Magnetfeld dreht sich; der Rotor dreht sich mechanisch.
+
+
+## Verständnis: Warum heißt es Asynchronmotor und sind alle Motoren so?
+
+- Nicht alle Elektromotoren funktionieren nach dem Asynchronprinzip. Es gibt unter anderem Asynchronmotoren, Synchronmotoren und Gleichstrommotoren.
+- Beim Asynchronmotor dreht sich der Rotor im motorischen Betrieb etwas langsamer als das Stator-Drehfeld. Die Drehzahlen sind nicht gleich; diese Differenz heißt Schlupf.
+- Beispiel M1 (bei angenommener Polpaarzahl 1): Drehfeld-Synchrondrehzahl 3000 min⁻¹ bei 50 Hz; Nenndrehzahl des Rotors 2860 min⁻¹; Differenz 140 min⁻¹.
+- Der Schlupf ist nötig: Bei exakt gleicher Drehzahl von Rotor und Drehfeld gäbe es im idealisierten stationären Betrieb keine Relativbewegung, keine induzierte Rotorspannung und kein elektromagnetisches Drehmoment.
+- Beim Synchronmotor dreht der Rotor im stationären Betrieb mit der Synchrondrehzahl des Drehfelds, z. B. durch Permanentmagnete oder eine erregte Rotorwicklung.
+- Ein klassischer Gleichstrommotor nutzt Gleichspannung und bei der Bürstenausführung Bürsten und Kommutator zur Stromübertragung/Umschaltung.
+- Merksatz: Asynchron = Rotor läuft nicht exakt synchron zum Drehfeld; synchron = Rotor läuft mit der Drehfelddrehzahl.
