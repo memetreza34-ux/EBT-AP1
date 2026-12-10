@@ -45,3 +45,12 @@ Merksatz: Außen erzeugt der Stator das Drehfeld; innen wird im Rotor Strom indu
 - Die drei Magnetfelder überlagern sich zu einem resultierenden Magnetfeld. Dessen Richtung wandert kontinuierlich rund um den Stator: das Drehfeld.
 - Die Wicklungen und der Stator bleiben mechanisch fest. Nur das resultierende Magnetfeld bewegt sich.
 - Merksatz: Drei räumlich versetzte Wicklungssysteme + drei zeitlich um 120° versetzte Ströme = umlaufendes Magnetfeld.
+
+
+## Verständnisfortschritt: Wechselspannung, Drehfeld und Rotorbewegung
+
+Der Lernende fasst zusammen, dass Wechselspannung ein sich ständig änderndes Magnetfeld erzeugt und diese Wirkung die Bewegung verursacht. Präzisierung:
+- Eine einzelne Wechselstromwicklung erzeugt ein zeitlich wechselndes Magnetfeld, aber nicht allein das gleichmäßig umlaufende Drehfeld.
+- Erst drei räumlich versetzte Stator-Wicklungssysteme, gespeist mit drei zeitlich um 120° versetzten Phasenströmen, erzeugen das umlaufende Stator-Drehfeld.
+- Das Drehfeld induziert Spannung und Strom in den kurzgeschlossenen Rotorstäben.
+- Die Wechselwirkung der Magnetfelder von Stator und Rotor erzeugt das Drehmoment, das den Rotor antreibt.
