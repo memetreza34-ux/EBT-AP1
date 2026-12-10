@@ -115,3 +115,15 @@ Präzisierung:
 - Beim Synchronmotor dreht der Rotor im stationären Betrieb mit der Synchrondrehzahl des Drehfelds, z. B. durch Permanentmagnete oder eine erregte Rotorwicklung.
 - Ein klassischer Gleichstrommotor nutzt Gleichspannung und bei der Bürstenausführung Bürsten und Kommutator zur Stromübertragung/Umschaltung.
 - Merksatz: Asynchron = Rotor läuft nicht exakt synchron zum Drehfeld; synchron = Rotor läuft mit der Drehfelddrehzahl.
+
+
+## Mündliche AP1-Erklärung – Funktionsablauf und Begriff Asynchronmotor
+
+Der Lernende kann den Ablauf inzwischen in eigenen Worten wiedergeben: L1/L2/L3 speisen die Statorwicklungen; die drei Phasenströme sind zeitlich um 120° verschoben; die räumlich versetzten Wicklungen erzeugen zusammen ein rotierendes resultierendes Magnetfeld; dieses induziert Spannung und Strom in den kurzgeschlossenen Rotorstäben; Rotorstrom erzeugt ein Rotor-Magnetfeld; die Wechselwirkung mit dem Stator-Drehfeld erzeugt Drehmoment; Rotor und Welle treiben die Last an.
+
+Präzise Korrekturen für die mündliche Prüfung:
+- Nicht der Stator dreht sich, sondern das Magnetfeld im feststehenden Stator.
+- Der Rotor läuft im motorischen Betrieb etwas langsamer als das Drehfeld. Die Differenz heißt Schlupf.
+- Der Schlupf ist erforderlich, damit das Drehfeld sich relativ zu den Rotorstäben bewegt und weiterhin Rotorspannung/-strom induziert werden. Ohne Rotorstrom entsteht im idealisierten stationären Betrieb kein elektromagnetisches Drehmoment.
+- Nicht sagen, der Rotor würde bei fehlendem Schlupf sofort mechanisch „gar nicht mehr drehen“. Präziser: Das antreibende elektromagnetische Drehmoment würde verschwinden; unter Last würde der Rotor langsamer werden, wodurch wieder Schlupf und Induktion entstehen.
+Prüfungsantwort: Drei Außenleiter speisen drei räumlich versetzte Statorwicklungen mit zeitlich um 120° verschobenen Strömen. Die Magnetfelder überlagern sich zum Drehfeld. Dieses induziert Spannung und Strom im kurzgeschlossenen Rotor. Die Wechselwirkung der Magnetfelder erzeugt Drehmoment und treibt Rotor, Welle und Last an. Asynchron heißt der Motor, weil der Rotor etwas langsamer als das Drehfeld läuft; diese Differenz ist der Schlupf.
