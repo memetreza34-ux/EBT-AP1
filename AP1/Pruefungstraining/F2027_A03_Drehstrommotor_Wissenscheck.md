@@ -127,3 +127,12 @@ Präzise Korrekturen für die mündliche Prüfung:
 - Der Schlupf ist erforderlich, damit das Drehfeld sich relativ zu den Rotorstäben bewegt und weiterhin Rotorspannung/-strom induziert werden. Ohne Rotorstrom entsteht im idealisierten stationären Betrieb kein elektromagnetisches Drehmoment.
 - Nicht sagen, der Rotor würde bei fehlendem Schlupf sofort mechanisch „gar nicht mehr drehen“. Präziser: Das antreibende elektromagnetische Drehmoment würde verschwinden; unter Last würde der Rotor langsamer werden, wodurch wieder Schlupf und Induktion entstehen.
 Prüfungsantwort: Drei Außenleiter speisen drei räumlich versetzte Statorwicklungen mit zeitlich um 120° verschobenen Strömen. Die Magnetfelder überlagern sich zum Drehfeld. Dieses induziert Spannung und Strom im kurzgeschlossenen Rotor. Die Wechselwirkung der Magnetfelder erzeugt Drehmoment und treibt Rotor, Welle und Last an. Asynchron heißt der Motor, weil der Rotor etwas langsamer als das Drehfeld läuft; diese Differenz ist der Schlupf.
+
+
+## Vergleich: Asynchronmotor und Synchronmotor
+
+- Synchronmotor: Der Rotor besitzt ein eigenes Magnetfeld, z. B. durch Permanentmagnete (Dauermagnete) oder durch eine elektrisch erregte Rotorwicklung. Es gibt auch Synchronmotoren mit Reluktanzprinzip.
+- Das Rotor-Magnetfeld koppelt sich an das rotierende Stator-Drehfeld. Im stationären Betrieb dreht sich der Rotor mit exakt derselben Drehzahl wie das Drehfeld: Synchrondrehzahl, Schlupf = 0.
+- Asynchronmotor mit Käfigläufer: Das Rotor-Magnetfeld entsteht erst durch induzierten Rotorstrom. Dafür ist Relativbewegung zwischen Drehfeld und Rotor nötig; im Motorbetrieb läuft der Rotor daher etwas langsamer als das Drehfeld (Schlupf > 0).
+- Nicht verwechseln: „Synchronmotor = immer Dauermagnet“ ist falsch. Dauermagnete sind eine häufige Bauart, aber keine Voraussetzung für jeden Synchronmotor.
+- Merksatz: Synchronmotor – Rotorfeld ist vorhanden/erregt und läuft synchron mit dem Drehfeld. Asynchronmotor – Rotorfeld wird induziert und benötigt Schlupf.
