@@ -95,3 +95,12 @@ Präzisierung:
 - Diese Differenz heißt Schlupf und erzeugt die Relativbewegung zwischen Drehfeld und Rotorstäben.
 - Ohne Relativbewegung (Rotor exakt auf Synchrondrehzahl) würde im idealen Asynchronmotor keine Rotor-EMK und kein Rotorstrom mehr induziert; das elektromagnetische Drehmoment würde verschwinden.
 - Merksatz: Der Rotor folgt dem Drehfeld, holt es im Motorbetrieb aber nicht ganz ein. Der Schlupf hält die Induktion und damit das Drehmoment aufrecht.
+
+
+## Klärung: Bewegt sich der Stator oder das Magnetfeld?
+
+- Der Stator ist der feststehende Teil des Motors. Er ist im Motorgehäuse befestigt und dreht sich nicht.
+- Auch die Kupferwicklungen und das Statorblechpaket bleiben mechanisch an ihrem Platz.
+- Nur das resultierende Magnetfeld (Drehfeld), das durch die drei phasenverschobenen Wicklungsströme entsteht, wandert rund um den Stator.
+- Der Rotor ist dagegen ein mechanisches Bauteil: Er dreht sich tatsächlich im Inneren des feststehenden Stators.
+- Merksatz: Stator steht still, sein Magnetfeld dreht sich; der Rotor dreht sich mechanisch.
