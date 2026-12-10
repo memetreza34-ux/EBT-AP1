@@ -35,3 +35,13 @@ Merksatz: Außen erzeugt der Stator das Drehfeld; innen wird im Rotor Strom indu
 - Der Rotor-Eisenkern aus lamelliertem Elektroblech führt/bündelt den magnetischen Fluss und unterstützt die magnetische Kopplung. Er ist nicht der vorgesehene Strompfad des Käfigläuferstroms.
 - Merksatz: Eisenkern führt den magnetischen Fluss; Rotorstäbe und Kurzschlussringe führen den induzierten Rotorstrom.
 - Induktion tritt auf, weil das Stator-Drehfeld sich relativ zu den Rotorstäben bewegt. Bei Stillstand des Rotors ist diese Relativbewegung besonders groß; im Betrieb bleibt wegen des Schlupfs eine kleinere Relativbewegung bestehen.
+
+
+## Verständnis: Warum dreht sich das Stator-Magnetfeld?
+
+- Eine einzelne Spule erzeugt ein Magnetfeld, dessen Richtung/Stärke sich mit dem Wechselstrom ändert; eine einzelne Spule allein erzeugt noch kein gleichmäßig umlaufendes Drehfeld.
+- Im Drehstrommotor sind drei Wicklungssysteme (U, V, W) räumlich versetzt im Stator angeordnet.
+- Die drei Phasenströme sind zeitlich um 120° gegeneinander verschoben. Dadurch ändern sich die drei Magnetfelder zeitlich versetzt.
+- Die drei Magnetfelder überlagern sich zu einem resultierenden Magnetfeld. Dessen Richtung wandert kontinuierlich rund um den Stator: das Drehfeld.
+- Die Wicklungen und der Stator bleiben mechanisch fest. Nur das resultierende Magnetfeld bewegt sich.
+- Merksatz: Drei räumlich versetzte Wicklungssysteme + drei zeitlich um 120° versetzte Ströme = umlaufendes Magnetfeld.
