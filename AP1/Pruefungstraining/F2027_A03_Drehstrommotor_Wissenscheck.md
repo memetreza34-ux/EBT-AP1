@@ -63,3 +63,13 @@ Präzisierung zur Vorstellung des Lernenden:
 - Diese einzelnen Magnetfelder addieren sich vektoriell zu einem resultierenden Magnetfeld.
 - Nicht einfach das jeweils stärkste einzelne Spulenfeld springt zur nächsten Spule. Vielmehr ändert sich die Richtung des resultierenden Gesamtfeldes kontinuierlich.
 - Der resultierende Nord-/Südpol bzw. die Achse des Gesamtfeldes dreht sich im Statorumfang.
+
+
+## Verständnis: Wo ist der Verbraucher im Rotorstromkreis?
+
+- Der Käfigläufer hat keinen extern angeschlossenen Verbraucher wie eine Lampe. Rotorstäbe und Kurzschlussringe bilden einen geschlossenen, induktiv gespeisten Stromkreis.
+- Die Rotorstäbe und Ringe besitzen elektrischen Widerstand. Dadurch entstehen Rotor-Kupferverluste und Wärme.
+- Der Rotorstrom ist zugleich notwendig, um das Rotor-Magnetfeld aufzubauen. Die Wechselwirkung mit dem Stator-Drehfeld erzeugt Drehmoment.
+- Elektrische Energie wird im Motor in mechanische Energie an der Welle umgewandelt; ein Teil geht als Verluste (u. a. Wärme) verloren.
+- Der mechanische Verbraucher ist z. B. das Sägeblatt bzw. die Maschine, die über die Welle angetrieben wird. Es ist nicht der elektrische Verbraucher im Rotorstromkreis.
+- Merksatz: Rotorstäbe/Kurzschlussringe bilden den induzierten elektrischen Stromkreis; die Last an der Welle nimmt die mechanische Leistung auf.
