@@ -54,3 +54,12 @@ Der Lernende fasst zusammen, dass Wechselspannung ein sich ständig änderndes M
 - Erst drei räumlich versetzte Stator-Wicklungssysteme, gespeist mit drei zeitlich um 120° versetzten Phasenströmen, erzeugen das umlaufende Stator-Drehfeld.
 - Das Drehfeld induziert Spannung und Strom in den kurzgeschlossenen Rotorstäben.
 - Die Wechselwirkung der Magnetfelder von Stator und Rotor erzeugt das Drehmoment, das den Rotor antreibt.
+
+
+## Verständnis: Wandert das Magnetfeld dort entlang, wo es am stärksten ist?
+
+Präzisierung zur Vorstellung des Lernenden:
+- Alle drei Stator-Wicklungssysteme erzeugen gleichzeitig Magnetfelder.
+- Diese einzelnen Magnetfelder addieren sich vektoriell zu einem resultierenden Magnetfeld.
+- Nicht einfach das jeweils stärkste einzelne Spulenfeld springt zur nächsten Spule. Vielmehr ändert sich die Richtung des resultierenden Gesamtfeldes kontinuierlich.
+- Der resultierende Nord-/Südpol bzw. die Achse des Gesamtfeldes dreht sich im Statorumfang.
