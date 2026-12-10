@@ -148,3 +148,20 @@ Antwort des Lernenden:
 - 50 Hz = Netzfrequenz; bei Wechselstrom 50 Perioden je Sekunde – richtig (umgangssprachlich „Schwingungen“).
 - cos φ = 0,85 = Leistungsfaktor – richtige Grundidee; nicht mit dem Phasenverschiebungswinkel φ verwechseln. φ ist der Winkel zwischen Spannung und Strom; cos φ ist dessen Kosinus.
 Bewertung: 5 Angaben sicher richtig, cos φ teilweise richtig; Begriff Leistungsfaktor präzisieren.
+
+
+## Verständnisfrage – elektrische Aufnahmeleistung und mechanische Abgabeleistung
+
+Frage: Wenn der Motor 1,5 kW mechanisch abgibt, muss er dann genau 1,5 kW elektrische Leistung aufnehmen?
+
+Antwort des Lernenden: Nein, es gibt Verluste; Energie geht beispielsweise als Wärme verloren.
+
+Bewertung: Grundprinzip richtig. Fachlich heißt es hier „Verluste“ statt „Toleranzen“.
+
+- P₂ = mechanische Abgabeleistung an der Motorwelle (hier 1,5 kW laut Typenschild).
+- P₁ = elektrische Wirkleistung, die der Motor aus dem Netz aufnimmt.
+- P₁ ist größer als P₂, weil ein Teil der aufgenommenen Leistung im Motor durch Verluste abgegeben wird.
+- Beispiele: Kupferverluste in den Wicklungen (Erwärmung), Eisenverluste im Blechpaket und mechanische Verluste durch Lagerreibung/Lüfter.
+- Wirkungsgrad: η = P₂ / P₁; daher ist η kleiner als 1.
+
+Merksatz: Die elektrische Aufnahmeleistung ist größer als die mechanische Abgabeleistung, weil im Motor Verluste entstehen. Lernzeit nicht gemessen.
