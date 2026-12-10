@@ -14,3 +14,14 @@ Nutzer möchte Stator, Läufer, vollständigen Aufbau und reales Drehprinzip gen
 
 ## Verständnisfrage – drei Spulen und Drehfeld
 Nutzer dachte, die drei Spulen bewegen sich bzw. sind um 120° versetzt und erzeugen dadurch das Magnetfeld. Korrektur/Vertiefung: Statorwicklungen sind fest; ihre Wicklungsachsen sind räumlich versetzt (bei der vereinfachten 2-poligen Darstellung 120 elektrische/mechanische Grad). Drei Ströme sind zeitlich um 120° phasenverschoben. Jede Wicklung erzeugt ein zeitlich veränderliches Magnetfeld; vektorielle Überlagerung ergibt ein resultierendes Magnetfeld, dessen Richtung kontinuierlich rotiert. Nicht die Spulen bewegen sich. Rotor in der Mitte wird durch Induktion, Rotorstrom und elektromagnetische Kraft/Drehmoment mitgenommen. Lernlücke: Nutzer braucht noch anschauliche Erklärung der zeitlichen Überlagerung und ggf. Momentaufnahme der drei Phasen. Noch keine Verständnisfrage gestellt nach der Erklärung.
+
+
+## Verständnisfrage: Zusammenhang zwischen Stator außen und Rotor innen
+
+Einfache Erklärung:
+- Stator außen: feststehender Eisenkern mit Kupferwicklungen. Drehstrom in den Wicklungen erzeugt ein umlaufendes Magnetfeld.
+- Rotor innen: drehbarer Eisenkern mit leitenden Rotorstäben, die an den Enden durch Kurzschlussringe verbunden sind (Käfigläufer).
+- Zwischen Stator und Rotor liegt ein kleiner Luftspalt; beide berühren sich nicht.
+- Das umlaufende Magnetfeld des Stators durchsetzt den Rotor und induziert Spannung bzw. Strom in dessen kurzgeschlossenen Leiterstäben.
+- Der Rotorstrom erzeugt ein eigenes Magnetfeld. Die magnetische Wechselwirkung mit dem Stator-Drehfeld erzeugt Drehmoment und setzt den Rotor samt Welle in Bewegung.
+Merksatz: Außen erzeugt der Stator das Drehfeld; innen wird im Rotor Strom induziert, wodurch Drehmoment entsteht. Im Rotor sitzt kein gewöhnlicher Dauermagnet.
