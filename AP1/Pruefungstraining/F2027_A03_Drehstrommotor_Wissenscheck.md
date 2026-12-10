@@ -85,3 +85,13 @@ Präzisierung zur Vorstellung des Lernenden:
 - Die Säge bzw. das Sägeblatt ist über die Welle mechanisch gekoppelt und dreht mit.
 - Rollen klar trennen: Stator = feststehend und erzeugt das Drehfeld; Rotor = dreht und setzt die elektromagnetische Wirkung in mechanische Drehbewegung um. Der Stator ist nicht bloß eine Halterung.
 - Der Rotor läuft im Motorbetrieb etwas langsamer als das Stator-Drehfeld (Schlupf); er kann das Drehfeld nicht dauerhaft exakt einholen, sonst würde keine Spannung mehr induziert.
+
+
+## Verständnis: Rotor folgt dem Takt des Stator-Drehfelds
+
+Der Lernende beschreibt zutreffend: Das Stator-Drehfeld gibt den Takt bzw. die Drehzahl vor, der Rotor folgt ihm, bleibt aber etwas zurück.
+Präzisierung:
+- Das Drehfeld läuft mit der Synchrondrehzahl; der Rotor läuft im Motorbetrieb in gleicher Richtung, aber etwas langsamer.
+- Diese Differenz heißt Schlupf und erzeugt die Relativbewegung zwischen Drehfeld und Rotorstäben.
+- Ohne Relativbewegung (Rotor exakt auf Synchrondrehzahl) würde im idealen Asynchronmotor keine Rotor-EMK und kein Rotorstrom mehr induziert; das elektromagnetische Drehmoment würde verschwinden.
+- Merksatz: Der Rotor folgt dem Drehfeld, holt es im Motorbetrieb aber nicht ganz ein. Der Schlupf hält die Induktion und damit das Drehmoment aufrecht.
