@@ -217,3 +217,7 @@ Lernender erkennt korrekt die Reduzierung von Anlaufstrom und Anlaufmoment sowie
 
 ## Umschaltzeitpunkt – Wissenscheck
 Lernender erkennt erhöhte Stromaufnahme bei zu früher Umschaltung. Teilweise richtig; längere Hochlaufzeit im Dreieck ist nicht zwingend. Bei niedriger Drehzahl und hohem Schlupf kann Umschaltung hohe Strom- und Drehmomentstöße verursachen. Erst bei ausreichendem Hochlauf umschalten. Lernzeit nicht erfasst.
+
+
+## Zu langer Sternbetrieb unter hoher Last
+Lernender erkennt korrekt Überlastungsgefahr, Erwärmung und mögliche Beschädigung. Bei für Dreieck-Nennbetrieb ausgelegtem Motor kann das reduzierte Drehmoment im Stern bei hoher Last zu Drehzahlabfall, erhöhtem Schlupf, Stillstand und Auslösen des Motorschutzes führen. Bewertung gut. Lernzeit nicht erfasst.
