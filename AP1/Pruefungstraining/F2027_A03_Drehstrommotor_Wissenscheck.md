@@ -189,3 +189,7 @@ Lernender antwortet korrekt mit Ja bei 400 V Δ und 400 V Netz; Begründung fehl
 
 ## Stern-Dreieck – Gegenbeispiel 11.12.2026
 230 V Δ / 400 V Y am 400-V-Netz: Lernender antwortet fälschlich Ja, da 230 V beim Start verfügbar seien. Korrektur: Sternbetrieb ergibt ca. 230 V pro Wicklung und ist der zulässige Dauerbetrieb; Dreieck ergibt 400 V pro Wicklung und damit unzulässige Überspannung. Netzspannung bleibt beim Umschalten unverändert. Lernlücke mit hoher AP1-Relevanz; erneut abfragen. Lernzeit nicht erfasst.
+
+
+## Stern/Dreieck – erneute Grundlagenklärung 11.12.2026
+Lernlücke weiterhin offen: Netzspannung zwischen Außenleitern und Wicklungsspannung werden verwechselt. 230/400-V-Netz: L-N 230 V, L-L 400 V. Motor benötigt gewöhnlich keinen N. Stern: gemeinsamer Sternpunkt, U_W = U_L/sqrt(3), I_L = I_W. Dreieck: jede Wicklung zwischen zwei Außenleitern, U_W = U_L, I_L = sqrt(3)*I_W. Typenschild 230 V Δ/400 V Y: Wicklung 230 V, am 400-V-Netz nur Stern zulässig. 400 V Δ/690 V Y: Wicklung 400 V, am 400-V-Netz Dreieck als Bemessungsbetrieb; Stern als reduzierter Anlauf bei geeigneter Last und sechs Anschlüssen. Anlaufstrom aus dem Netz und Anlaufmoment im Stern näherungsweise ein Drittel des direkten Dreieckanlaufs. Erneute ausführliche Erklärung mit interaktivem Spannungsvergleich. Nächste Kontrollfrage: Welche Spannung bekommt eine einzelne Wicklung eines 400 V Δ/690 V Y Motors im Stern am 400-V-Netz? Lernzeit nicht erfasst.
