@@ -205,3 +205,7 @@ Lernender meint beide Schaltungen seien zulässig bei 400 V Δ / 690 V Y am 690-
 
 ## Stern/Dreieck – erfolgreicher Kontrollversuch
 230 V Δ / 400 V Y am 230-V-Drehstromnetz: Lernender wählt korrekt Dreieck und begründet selbstständig mit 133 V im Stern und 230 V im Dreieck. Vollständig richtig. Weitere Anwendung zur Festigung sinnvoll. Lernzeit nicht erfasst.
+
+
+## Zweck des Stern-Dreieck-Anlaufs
+Lernender erkennt korrekt die Reduzierung von Anlaufstrom und Anlaufmoment sowie Umschaltung nach dem Hochlaufen. Beide Anlaufgrößen im Stern näherungsweise ein Drittel gegenüber direktem Dreieckanlauf. Lernzeit nicht erfasst.
