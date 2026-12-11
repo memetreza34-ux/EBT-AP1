@@ -221,3 +221,7 @@ Lernender erkennt erhöhte Stromaufnahme bei zu früher Umschaltung. Teilweise r
 
 ## Zu langer Sternbetrieb unter hoher Last
 Lernender erkennt korrekt Überlastungsgefahr, Erwärmung und mögliche Beschädigung. Bei für Dreieck-Nennbetrieb ausgelegtem Motor kann das reduzierte Drehmoment im Stern bei hoher Last zu Drehzahlabfall, erhöhtem Schlupf, Stillstand und Auslösen des Motorschutzes führen. Bewertung gut. Lernzeit nicht erfasst.
+
+
+## Wicklungsstrom im Stern
+Bei 6 A Außenleiterstrom nennt der Lernende korrekt 6 A Wicklungsstrom. I_L = I_Str im Stern; im symmetrischen Dreieck I_Str = I_L/sqrt(3). Bewertung vollständig richtig. Lernzeit nicht erfasst.
