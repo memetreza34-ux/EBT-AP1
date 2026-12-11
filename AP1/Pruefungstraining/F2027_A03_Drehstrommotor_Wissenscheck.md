@@ -229,3 +229,7 @@ Bei 6 A Außenleiterstrom nennt der Lernende korrekt 6 A Wicklungsstrom. I_L = I
 
 ## Wicklungsstrom im Dreieck
 Bei 12 A Außenleiterstrom nennt der Lernende korrekt die Division durch sqrt(3). Ergebnis 6,93 A. Rechenansatz richtig. Lernzeit nicht erfasst.
+
+
+## Drehstrom-Wirkleistung – Wissenscheck
+Lernender nennt korrekt P1 = sqrt(3) * 400 V * 3,25 A * 0,85 und fragt nach Stern/Dreieck-Unterschied. Ergebnis ca. 1914 W. Formel gilt bei symmetrischer Belastung in beiden Schaltungen mit Außenleitergrößen; tatsächliche Betriebswerte können sich ändern. P2 = 1,5 kW. Werte aus bisherigen Typenschildangaben, kein Messnachweis. Lernzeit nicht erfasst.
