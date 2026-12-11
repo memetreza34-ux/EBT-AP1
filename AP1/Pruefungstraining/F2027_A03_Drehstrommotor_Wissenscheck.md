@@ -177,3 +177,7 @@ Bei 3000/min Drehfelddrehzahl und 2860/min Läuferdrehzahl nennt der Lernende ko
 
 ## Belastung und Schlupf – 11.12.2026
 Lernender antwortet korrekt: Schlupf wird bei höherer Last größer. Begründung noch nicht selbst genannt. Im stabilen Motorbetrieb sinkt die Läuferdrehzahl bei konstanter Frequenz, Schlupf, Rotorstrom und Drehmoment steigen. Lernzeit nicht erfasst.
+
+
+## Drehrichtungsumkehr – 11.12.2026
+Antwort: Zwei beliebige Außenleiter tauschen. Vollständig richtig. Phasenfolge und Drehfeldrichtung kehren sich um. Umklemmen unter Einhaltung der fünf Sicherheitsregeln. Praktischer Nachweis offen; Lernzeit nicht erfasst.
