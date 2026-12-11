@@ -209,3 +209,7 @@ Lernender meint beide Schaltungen seien zulässig bei 400 V Δ / 690 V Y am 690-
 
 ## Zweck des Stern-Dreieck-Anlaufs
 Lernender erkennt korrekt die Reduzierung von Anlaufstrom und Anlaufmoment sowie Umschaltung nach dem Hochlaufen. Beide Anlaufgrößen im Stern näherungsweise ein Drittel gegenüber direktem Dreieckanlauf. Lernzeit nicht erfasst.
+
+
+## Anlaufstrom – Wissenscheck
+Übungswert direkter Dreieckanlauf 30 A. Lernender nennt korrekt 10 A beim Sternanlauf. Näherungsweise I_Y = I_Δ/3 für den Netz-Anlaufstrom desselben Motors. Vollständig richtig. Lernzeit nicht erfasst.
