@@ -225,3 +225,7 @@ Lernender erkennt korrekt Überlastungsgefahr, Erwärmung und mögliche Beschäd
 
 ## Wicklungsstrom im Stern
 Bei 6 A Außenleiterstrom nennt der Lernende korrekt 6 A Wicklungsstrom. I_L = I_Str im Stern; im symmetrischen Dreieck I_Str = I_L/sqrt(3). Bewertung vollständig richtig. Lernzeit nicht erfasst.
+
+
+## Wicklungsstrom im Dreieck
+Bei 12 A Außenleiterstrom nennt der Lernende korrekt die Division durch sqrt(3). Ergebnis 6,93 A. Rechenansatz richtig. Lernzeit nicht erfasst.
