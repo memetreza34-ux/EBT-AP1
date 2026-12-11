@@ -185,3 +185,7 @@ Antwort: Zwei beliebige Außenleiter tauschen. Vollständig richtig. Phasenfolge
 
 ## Stern-Dreieck-Anlauf – 11.12.2026
 Lernender antwortet korrekt mit Ja bei 400 V Δ und 400 V Netz; Begründung fehlt. Grundsätzlich möglich bei sechs zugänglichen Wicklungsanschlüssen und geeigneter Last. Stern: ca. 230 V je Wicklung, Dreieck: 400 V. Anlaufstrom und Anlaufmoment reduziert. Konkrete Eignung der Anlage nicht nachgewiesen. Lernzeit nicht erfasst.
+
+
+## Stern-Dreieck – Gegenbeispiel 11.12.2026
+230 V Δ / 400 V Y am 400-V-Netz: Lernender antwortet fälschlich Ja, da 230 V beim Start verfügbar seien. Korrektur: Sternbetrieb ergibt ca. 230 V pro Wicklung und ist der zulässige Dauerbetrieb; Dreieck ergibt 400 V pro Wicklung und damit unzulässige Überspannung. Netzspannung bleibt beim Umschalten unverändert. Lernlücke mit hoher AP1-Relevanz; erneut abfragen. Lernzeit nicht erfasst.
