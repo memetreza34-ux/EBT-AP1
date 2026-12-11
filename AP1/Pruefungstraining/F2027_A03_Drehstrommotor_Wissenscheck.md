@@ -233,3 +233,7 @@ Bei 12 A Außenleiterstrom nennt der Lernende korrekt die Division durch sqrt(3)
 
 ## Drehstrom-Wirkleistung – Wissenscheck
 Lernender nennt korrekt P1 = sqrt(3) * 400 V * 3,25 A * 0,85 und fragt nach Stern/Dreieck-Unterschied. Ergebnis ca. 1914 W. Formel gilt bei symmetrischer Belastung in beiden Schaltungen mit Außenleitergrößen; tatsächliche Betriebswerte können sich ändern. P2 = 1,5 kW. Werte aus bisherigen Typenschildangaben, kein Messnachweis. Lernzeit nicht erfasst.
+
+
+## Scheinleistung – Wissenscheck
+Lernender nennt S = U * I, teilweise richtig (einphasig); bei symmetrischem Drehstrom mit Außenleitergrößen fehlt sqrt(3). S = sqrt(3)*400*3,25 = 2251,67 VA. Einheit nicht selbst genannt. Wiederholung erforderlich. Lernzeit nicht erfasst.
