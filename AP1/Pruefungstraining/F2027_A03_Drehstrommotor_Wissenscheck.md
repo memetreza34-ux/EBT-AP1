@@ -181,3 +181,7 @@ Lernender antwortet korrekt: Schlupf wird bei höherer Last größer. Begründun
 
 ## Drehrichtungsumkehr – 11.12.2026
 Antwort: Zwei beliebige Außenleiter tauschen. Vollständig richtig. Phasenfolge und Drehfeldrichtung kehren sich um. Umklemmen unter Einhaltung der fünf Sicherheitsregeln. Praktischer Nachweis offen; Lernzeit nicht erfasst.
+
+
+## Stern-Dreieck-Anlauf – 11.12.2026
+Lernender antwortet korrekt mit Ja bei 400 V Δ und 400 V Netz; Begründung fehlt. Grundsätzlich möglich bei sechs zugänglichen Wicklungsanschlüssen und geeigneter Last. Stern: ca. 230 V je Wicklung, Dreieck: 400 V. Anlaufstrom und Anlaufmoment reduziert. Konkrete Eignung der Anlage nicht nachgewiesen. Lernzeit nicht erfasst.
