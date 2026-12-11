@@ -169,3 +169,7 @@ Merksatz: Die elektrische Aufnahmeleistung ist größer als die mechanische Abga
 
 ## Wirkungsgrad – Wissenscheck 11.12.2026
 Übungsannahme P1 = 1,8 kW, P2 = 1,5 kW. Lernender nennt korrekt 1,5 / 1,8 × 100. Ergebnis 83,33 %, Verlustanteil 16,67 %. Rechenweg vollständig richtig. P1 ist hier ein hypothetischer Übungswert, kein bestätigter Motormesswert. Lernzeit nicht erfasst.
+
+
+## Schlupf – Wissenscheck 11.12.2026
+Bei 3000/min Drehfelddrehzahl und 2860/min Läuferdrehzahl nennt der Lernende korrekt die Differenz 140/min, aber noch nicht den Prozentwert. Teilweise richtig. s = (3000−2860)/3000 × 100 % = 4,67 %. Prozentrechnung zum Schlupf wiederholen. Lernzeit nicht erfasst.
