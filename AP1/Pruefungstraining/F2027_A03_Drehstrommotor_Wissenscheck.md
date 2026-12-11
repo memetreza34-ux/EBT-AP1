@@ -213,3 +213,7 @@ Lernender erkennt korrekt die Reduzierung von Anlaufstrom und Anlaufmoment sowie
 
 ## Anlaufstrom – Wissenscheck
 Übungswert direkter Dreieckanlauf 30 A. Lernender nennt korrekt 10 A beim Sternanlauf. Näherungsweise I_Y = I_Δ/3 für den Netz-Anlaufstrom desselben Motors. Vollständig richtig. Lernzeit nicht erfasst.
+
+
+## Umschaltzeitpunkt – Wissenscheck
+Lernender erkennt erhöhte Stromaufnahme bei zu früher Umschaltung. Teilweise richtig; längere Hochlaufzeit im Dreieck ist nicht zwingend. Bei niedriger Drehzahl und hohem Schlupf kann Umschaltung hohe Strom- und Drehmomentstöße verursachen. Erst bei ausreichendem Hochlauf umschalten. Lernzeit nicht erfasst.
