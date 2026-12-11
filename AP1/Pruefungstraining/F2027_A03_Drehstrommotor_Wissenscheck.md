@@ -201,3 +201,7 @@ Lernender erkennt selbstständig: Stern teilt Außenleiterspannung durch sqrt(3)
 
 ## Typenschild-Zuordnung am 690-V-Netz
 Lernender meint beide Schaltungen seien zulässig bei 400 V Δ / 690 V Y am 690-V-Netz. Fehler: Spannungsangaben nicht der jeweiligen Schaltung zugeordnet. Stern ca. 398,4 V je Wicklung, zulässig; Dreieck 690 V je Wicklung, unzulässig. Wicklungsbemessung 400 V. Zuordnung weiter üben.
+
+
+## Stern/Dreieck – erfolgreicher Kontrollversuch
+230 V Δ / 400 V Y am 230-V-Drehstromnetz: Lernender wählt korrekt Dreieck und begründet selbstständig mit 133 V im Stern und 230 V im Dreieck. Vollständig richtig. Weitere Anwendung zur Festigung sinnvoll. Lernzeit nicht erfasst.
