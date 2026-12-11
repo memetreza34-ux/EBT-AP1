@@ -197,3 +197,7 @@ Lernlücke weiterhin offen: Netzspannung zwischen Außenleitern und Wicklungsspa
 
 ## Verständnisfortschritt Stern/Dreieck – 11.12.2026
 Lernender erkennt selbstständig: Stern teilt Außenleiterspannung durch sqrt(3), Dreieck legt volle Außenleiterspannung an jede Wicklung. Für 230 V Wicklungsspannung benötigt man ca. 400 V Außenleiterspannung im Stern oder 230 V im Dreieck. Grundprinzip richtig; Anwendung auf Typenschild erneut prüfen. Lernzeit nicht erfasst.
+
+
+## Typenschild-Zuordnung am 690-V-Netz
+Lernender meint beide Schaltungen seien zulässig bei 400 V Δ / 690 V Y am 690-V-Netz. Fehler: Spannungsangaben nicht der jeweiligen Schaltung zugeordnet. Stern ca. 398,4 V je Wicklung, zulässig; Dreieck 690 V je Wicklung, unzulässig. Wicklungsbemessung 400 V. Zuordnung weiter üben.
