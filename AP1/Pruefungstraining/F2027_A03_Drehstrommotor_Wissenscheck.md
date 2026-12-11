@@ -173,3 +173,7 @@ Merksatz: Die elektrische Aufnahmeleistung ist größer als die mechanische Abga
 
 ## Schlupf – Wissenscheck 11.12.2026
 Bei 3000/min Drehfelddrehzahl und 2860/min Läuferdrehzahl nennt der Lernende korrekt die Differenz 140/min, aber noch nicht den Prozentwert. Teilweise richtig. s = (3000−2860)/3000 × 100 % = 4,67 %. Prozentrechnung zum Schlupf wiederholen. Lernzeit nicht erfasst.
+
+
+## Belastung und Schlupf – 11.12.2026
+Lernender antwortet korrekt: Schlupf wird bei höherer Last größer. Begründung noch nicht selbst genannt. Im stabilen Motorbetrieb sinkt die Läuferdrehzahl bei konstanter Frequenz, Schlupf, Rotorstrom und Drehmoment steigen. Lernzeit nicht erfasst.
