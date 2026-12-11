@@ -237,3 +237,7 @@ Lernender nennt korrekt P1 = sqrt(3) * 400 V * 3,25 A * 0,85 und fragt nach Ster
 
 ## Scheinleistung – Wissenscheck
 Lernender nennt S = U * I, teilweise richtig (einphasig); bei symmetrischem Drehstrom mit Außenleitergrößen fehlt sqrt(3). S = sqrt(3)*400*3,25 = 2251,67 VA. Einheit nicht selbst genannt. Wiederholung erforderlich. Lernzeit nicht erfasst.
+
+
+## Bedeutung der Blindleistung
+Lernender erkennt Zusammenhang zwischen Spulen, Blindleistung und Magnetfeld. Grundgedanke richtig. Korrektur: Reale Spulen nehmen auch Wirkleistung auf (ohmsche Verluste). Induktive Blindleistung steht mit periodischem Energieaustausch zur Magnetisierung in Verbindung, liefert keine nutzbare mechanische Arbeit. Lernzeit nicht erfasst.
