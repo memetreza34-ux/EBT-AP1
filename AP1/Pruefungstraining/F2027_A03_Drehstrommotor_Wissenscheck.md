@@ -165,3 +165,7 @@ Bewertung: Grundprinzip richtig. Fachlich heißt es hier „Verluste“ statt �
 - Wirkungsgrad: η = P₂ / P₁; daher ist η kleiner als 1.
 
 Merksatz: Die elektrische Aufnahmeleistung ist größer als die mechanische Abgabeleistung, weil im Motor Verluste entstehen. Lernzeit nicht gemessen.
+
+
+## Wirkungsgrad – Wissenscheck 11.12.2026
+Übungsannahme P1 = 1,8 kW, P2 = 1,5 kW. Lernender nennt korrekt 1,5 / 1,8 × 100. Ergebnis 83,33 %, Verlustanteil 16,67 %. Rechenweg vollständig richtig. P1 ist hier ein hypothetischer Übungswert, kein bestätigter Motormesswert. Lernzeit nicht erfasst.
