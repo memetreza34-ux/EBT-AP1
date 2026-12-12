@@ -241,3 +241,7 @@ Lernender nennt S = U * I, teilweise richtig (einphasig); bei symmetrischem Dreh
 
 ## Bedeutung der Blindleistung
 Lernender erkennt Zusammenhang zwischen Spulen, Blindleistung und Magnetfeld. Grundgedanke richtig. Korrektur: Reale Spulen nehmen auch Wirkleistung auf (ohmsche Verluste). Induktive Blindleistung steht mit periodischem Energieaustausch zur Magnetisierung in Verbindung, liefert keine nutzbare mechanische Arbeit. Lernzeit nicht erfasst.
+
+
+## Wirkungsgrad und Verlustleistung
+Lernender nennt korrekt P2/P1 = 1,5/1,914. Prozentwert und Verlustleistung fehlen. Mit gerundetem P1: eta = 78,37 %, Pv = 414 W. Bewertung: Ansatz richtig, Aufgabe teilweise vollständig. Lernzeit nicht erfasst.
