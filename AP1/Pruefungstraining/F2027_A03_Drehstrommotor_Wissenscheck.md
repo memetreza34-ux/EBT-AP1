@@ -305,3 +305,7 @@ Körperschluss korrekt erkannt. PE ermöglicht Fehlerstrompfad und automatische 
 
 ## Isolationsmessung Motor
 500 V DC richtig genannt; Messpunkte nicht eindeutig. Wicklungen gegen PE/Gehäuse, Isolationsmessgerät, MΩ. Freischalten, empfindliche Elektronik trennen, Herstellervorgaben beachten. Bewertung teilweise richtig.
+
+
+## Bewertung Isolationswiderstand
+Motor 1 mit 200 MΩ richtig als besser erkannt; hoher Isolationswiderstand begrenzt Fehlerstrom. Motor 2 mit 0,2 MΩ unterschreitet üblichen Anlagenprüfwert 1 MΩ. Herstellervorgaben für einzelne Motoren gesondert beachten. Bewertung gut.
