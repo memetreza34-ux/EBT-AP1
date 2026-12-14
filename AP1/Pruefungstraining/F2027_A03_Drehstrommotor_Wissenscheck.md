@@ -273,3 +273,7 @@ Halbierung der Drehzahl bei 50 auf 25 Hz richtig erkannt. Drehfelddrehzahl exakt
 
 ## Frequenzumrichter U/f-Kennlinie
 Lernender kennt Grund für Spannungsabsenkung noch nicht. Vereinfachte U/f-Steuerung unterhalb Nennfrequenz hält magnetischen Fluss ungefähr konstant. Beispiel 400 V/50 Hz = 200 V/25 Hz = 8 V/Hz. Zu hohe Spannung bei niedriger Frequenz kann Sättigung, erhöhten Magnetisierungsstrom und Überhitzung verursachen. Wiederholen; keine konkreten FU-Parameter verifiziert.
+
+
+## Eigenkühlung bei niedriger Drehzahl
+Lernender verwechselt Kühlungsproblem mit U/f-Verhältnis. Wellenlüfter fördert bei niedriger Drehzahl weniger Kühlluft; bei entsprechender Last Überhitzung möglich. Fremdlüfter als unabhängige Kühlung erklärt. Wiederholen.
