@@ -297,3 +297,7 @@ Lernender konnte Vorteile nicht nennen. Drehzahlregelung, kontrollierter Anlaufs
 
 ## IP55
 Erste Ziffer Fremdkörper, zweite Wasser richtig zugeordnet. Berührungsschutz und konkrete Bedeutung ergänzt: staubgeschützt, vollständiger Berührungsschutz, Schutz gegen Strahlwasser. Nutzer hat Tabellenbuch gerade nicht zur Hand; genaue Buchseite nicht geprüft.
+
+
+## Körperschluss am Motor
+Körperschluss korrekt erkannt. PE ermöglicht Fehlerstrompfad und automatische Abschaltung bei erfüllten Abschaltbedingungen. Schutzfunktion in Antwort noch nicht erläutert.
