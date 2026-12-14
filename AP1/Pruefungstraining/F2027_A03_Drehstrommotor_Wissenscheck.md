@@ -281,3 +281,7 @@ Lernender verwechselt Kühlungsproblem mit U/f-Verhältnis. Wellenlüfter förde
 
 ## Hauptbaugruppen des Frequenzumrichters
 Antwort vermutlich Freilaufdiode, Gleichrichter und Transistor. Gleichrichter richtig; Bauteile und Baugruppen unterscheiden. Typischer Spannungszwischenkreis-FU: Gleichrichter AC/DC, Gleichspannungszwischenkreis mit Kondensatoren, Wechselrichter DC/AC mit Leistungstransistoren. Bewertung teilweise richtig, wiederholen.
+
+
+## Zwischenkreiskondensatoren
+Speicherfunktion richtig erkannt. Glättung und Stabilisierung der Zwischenkreisspannung ergänzt. Gefährliche Restspannung nach Abschaltung beachten. Bewertung gut.
