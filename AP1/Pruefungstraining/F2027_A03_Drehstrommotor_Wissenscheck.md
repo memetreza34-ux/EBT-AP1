@@ -245,3 +245,7 @@ Lernender erkennt Zusammenhang zwischen Spulen, Blindleistung und Magnetfeld. Gr
 
 ## Wirkungsgrad und Verlustleistung
 Lernender nennt korrekt P2/P1 = 1,5/1,914. Prozentwert und Verlustleistung fehlen. Mit gerundetem P1: eta = 78,37 %, Pv = 414 W. Bewertung: Ansatz richtig, Aufgabe teilweise vollständig. Lernzeit nicht erfasst.
+
+
+## Drehmoment – Lernlücke
+Lernender kennt Formel noch nicht. M = 9550 * P2[kW] / n[U/min], Ergebnis bei 1,5 kW und 2860 U/min ca. 5,01 Nm. Wiederholen. Auch Umschaltzeit Stern-Dreieck erneut erklärt. Lernzeit nicht erfasst.
