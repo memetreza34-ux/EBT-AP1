@@ -269,3 +269,7 @@ Kein selbstständiger Anlauf richtig erkannt, Begründung zu geringer Einschalts
 
 ## Frequenz und Drehzahl
 Halbierung der Drehzahl bei 50 auf 25 Hz richtig erkannt. Drehfelddrehzahl exakt halbiert, Läuferdrehzahl abhängig vom Schlupf ungefähr halbiert. Bewertung gut.
+
+
+## Frequenzumrichter U/f-Kennlinie
+Lernender kennt Grund für Spannungsabsenkung noch nicht. Vereinfachte U/f-Steuerung unterhalb Nennfrequenz hält magnetischen Fluss ungefähr konstant. Beispiel 400 V/50 Hz = 200 V/25 Hz = 8 V/Hz. Zu hohe Spannung bei niedriger Frequenz kann Sättigung, erhöhten Magnetisierungsstrom und Überhitzung verursachen. Wiederholen; keine konkreten FU-Parameter verifiziert.
