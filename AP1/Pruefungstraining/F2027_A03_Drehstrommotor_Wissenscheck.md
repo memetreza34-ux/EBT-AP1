@@ -301,3 +301,7 @@ Erste Ziffer Fremdkörper, zweite Wasser richtig zugeordnet. Berührungsschutz u
 
 ## Körperschluss am Motor
 Körperschluss korrekt erkannt. PE ermöglicht Fehlerstrompfad und automatische Abschaltung bei erfüllten Abschaltbedingungen. Schutzfunktion in Antwort noch nicht erläutert.
+
+
+## Isolationsmessung Motor
+500 V DC richtig genannt; Messpunkte nicht eindeutig. Wicklungen gegen PE/Gehäuse, Isolationsmessgerät, MΩ. Freischalten, empfindliche Elektronik trennen, Herstellervorgaben beachten. Bewertung teilweise richtig.
