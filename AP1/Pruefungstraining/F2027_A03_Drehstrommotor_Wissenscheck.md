@@ -257,3 +257,7 @@ Kurzschluss bei gleichzeitigem Einschalten beider Schütze korrekt erkannt. Dreh
 
 ## Verriegelungsarten
 Lernender kennt Prinzip aus Wendeschützschaltung und nennt digitale Verriegelung. Elektrische Verriegelung über gegenseitige Öffner-Hilfskontakte, mechanische Sperre und programmtechnische SPS-Verriegelung erklärt. Fachbegriffe wiederholen. Bewertung teilweise richtig.
+
+
+## Phasenausfall im laufenden Betrieb
+Lernender erkennt Weiterlaufen, reduziertes Drehmoment, möglichen Stromanstieg in verbleibenden Außenleitern, Erwärmung und schnellere Auslösung bei phasenausfallempfindlichem MSS. Bei hoher Last Stillstand möglich. Bewertung sehr gut (5/5 didaktische Punkte, keine offizielle IHK-Bewertung).
