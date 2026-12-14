@@ -249,3 +249,7 @@ Lernender nennt korrekt P2/P1 = 1,5/1,914. Prozentwert und Verlustleistung fehle
 
 ## Drehmoment – Lernlücke
 Lernender kennt Formel noch nicht. M = 9550 * P2[kW] / n[U/min], Ergebnis bei 1,5 kW und 2860 U/min ca. 5,01 Nm. Wiederholen. Auch Umschaltzeit Stern-Dreieck erneut erklärt. Lernzeit nicht erfasst.
+
+
+## Stern-Dreieck-Verriegelung
+Kurzschluss bei gleichzeitigem Einschalten beider Schütze korrekt erkannt. Drehmomentberechnung auf Nutzerwunsch mangels Taschenrechner vorerst zurückgestellt.
