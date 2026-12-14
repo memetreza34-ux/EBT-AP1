@@ -309,3 +309,7 @@ Körperschluss korrekt erkannt. PE ermöglicht Fehlerstrompfad und automatische 
 
 ## Bewertung Isolationswiderstand
 Motor 1 mit 200 MΩ richtig als besser erkannt; hoher Isolationswiderstand begrenzt Fehlerstrom. Motor 2 mit 0,2 MΩ unterschreitet üblichen Anlagenprüfwert 1 MΩ. Herstellervorgaben für einzelne Motoren gesondert beachten. Bewertung gut.
+
+
+## Wicklungswiderstand und Unterbrechung
+Lernender deutet OL bei W1-W2 fälschlich als Durchgang. OL bedeutet Messbereichsüberschreitung; bei den gegebenen Vergleichswerten 4,2 Ohm an U und V ist eine Unterbrechung im W-Wicklungskreis naheliegend, Messkontakt prüfen. Nahezu null Ohm allein beweist keinen Wicklungskurzschluss. Wiederholen.
