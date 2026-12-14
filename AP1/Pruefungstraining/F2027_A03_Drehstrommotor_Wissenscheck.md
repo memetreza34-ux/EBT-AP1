@@ -293,3 +293,7 @@ Restenergie und notwendige Entladezeit richtig erkannt. Herstellervorgaben, Sich
 
 ## Vorteile Frequenzumrichter gegenüber Stern-Dreieck
 Lernender konnte Vorteile nicht nennen. Drehzahlregelung, kontrollierter Anlaufstrom, sanftes Anfahren/Abbremsen, anwendungsabhängige Energieeinsparung und Drehrichtungsänderung erklärt. Wiederholen. Allgemeiner Vergleich, keine gerätespezifischen Daten.
+
+
+## IP55
+Erste Ziffer Fremdkörper, zweite Wasser richtig zugeordnet. Berührungsschutz und konkrete Bedeutung ergänzt: staubgeschützt, vollständiger Berührungsschutz, Schutz gegen Strahlwasser. Nutzer hat Tabellenbuch gerade nicht zur Hand; genaue Buchseite nicht geprüft.
