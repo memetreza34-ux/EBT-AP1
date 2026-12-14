@@ -265,3 +265,7 @@ Lernender erkennt Weiterlaufen, reduziertes Drehmoment, möglichen Stromanstieg 
 
 ## Phasenausfall beim Anlauf
 Kein selbstständiger Anlauf richtig erkannt, Begründung zu geringer Einschaltstrom falsch. Pulsierendes Feld, im ideal symmetrischen Motor kein resultierendes Anlaufmoment; hoher Strom und Erwärmung möglich. Wiederholen.
+
+
+## Frequenz und Drehzahl
+Halbierung der Drehzahl bei 50 auf 25 Hz richtig erkannt. Drehfelddrehzahl exakt halbiert, Läuferdrehzahl abhängig vom Schlupf ungefähr halbiert. Bewertung gut.
