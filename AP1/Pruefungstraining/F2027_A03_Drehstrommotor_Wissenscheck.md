@@ -253,3 +253,7 @@ Lernender kennt Formel noch nicht. M = 9550 * P2[kW] / n[U/min], Ergebnis bei 1,
 
 ## Stern-Dreieck-Verriegelung
 Kurzschluss bei gleichzeitigem Einschalten beider Schütze korrekt erkannt. Drehmomentberechnung auf Nutzerwunsch mangels Taschenrechner vorerst zurückgestellt.
+
+
+## Verriegelungsarten
+Lernender kennt Prinzip aus Wendeschützschaltung und nennt digitale Verriegelung. Elektrische Verriegelung über gegenseitige Öffner-Hilfskontakte, mechanische Sperre und programmtechnische SPS-Verriegelung erklärt. Fachbegriffe wiederholen. Bewertung teilweise richtig.
