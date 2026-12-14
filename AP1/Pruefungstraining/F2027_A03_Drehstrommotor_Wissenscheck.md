@@ -285,3 +285,7 @@ Antwort vermutlich Freilaufdiode, Gleichrichter und Transistor. Gleichrichter ri
 
 ## Zwischenkreiskondensatoren
 Speicherfunktion richtig erkannt. Glättung und Stabilisierung der Zwischenkreisspannung ergänzt. Gefährliche Restspannung nach Abschaltung beachten. Bewertung gut.
+
+
+## Sicherheit am Frequenzumrichter
+Restenergie und notwendige Entladezeit richtig erkannt. Herstellervorgaben, Sicherung gegen Wiedereinschalten und Feststellen der Spannungsfreiheit ergänzt. Bewertung gut. Gerätespezifische Entladezeit nicht verifiziert.
