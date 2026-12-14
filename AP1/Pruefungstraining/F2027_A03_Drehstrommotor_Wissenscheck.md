@@ -289,3 +289,7 @@ Speicherfunktion richtig erkannt. Glättung und Stabilisierung der Zwischenkreis
 
 ## Sicherheit am Frequenzumrichter
 Restenergie und notwendige Entladezeit richtig erkannt. Herstellervorgaben, Sicherung gegen Wiedereinschalten und Feststellen der Spannungsfreiheit ergänzt. Bewertung gut. Gerätespezifische Entladezeit nicht verifiziert.
+
+
+## Vorteile Frequenzumrichter gegenüber Stern-Dreieck
+Lernender konnte Vorteile nicht nennen. Drehzahlregelung, kontrollierter Anlaufstrom, sanftes Anfahren/Abbremsen, anwendungsabhängige Energieeinsparung und Drehrichtungsänderung erklärt. Wiederholen. Allgemeiner Vergleich, keine gerätespezifischen Daten.
