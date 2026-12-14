@@ -277,3 +277,7 @@ Lernender kennt Grund für Spannungsabsenkung noch nicht. Vereinfachte U/f-Steue
 
 ## Eigenkühlung bei niedriger Drehzahl
 Lernender verwechselt Kühlungsproblem mit U/f-Verhältnis. Wellenlüfter fördert bei niedriger Drehzahl weniger Kühlluft; bei entsprechender Last Überhitzung möglich. Fremdlüfter als unabhängige Kühlung erklärt. Wiederholen.
+
+
+## Hauptbaugruppen des Frequenzumrichters
+Antwort vermutlich Freilaufdiode, Gleichrichter und Transistor. Gleichrichter richtig; Bauteile und Baugruppen unterscheiden. Typischer Spannungszwischenkreis-FU: Gleichrichter AC/DC, Gleichspannungszwischenkreis mit Kondensatoren, Wechselrichter DC/AC mit Leistungstransistoren. Bewertung teilweise richtig, wiederholen.
