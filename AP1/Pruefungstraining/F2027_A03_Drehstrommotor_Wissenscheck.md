@@ -261,3 +261,7 @@ Lernender kennt Prinzip aus Wendeschützschaltung und nennt digitale Verriegelun
 
 ## Phasenausfall im laufenden Betrieb
 Lernender erkennt Weiterlaufen, reduziertes Drehmoment, möglichen Stromanstieg in verbleibenden Außenleitern, Erwärmung und schnellere Auslösung bei phasenausfallempfindlichem MSS. Bei hoher Last Stillstand möglich. Bewertung sehr gut (5/5 didaktische Punkte, keine offizielle IHK-Bewertung).
+
+
+## Phasenausfall beim Anlauf
+Kein selbstständiger Anlauf richtig erkannt, Begründung zu geringer Einschaltstrom falsch. Pulsierendes Feld, im ideal symmetrischen Motor kein resultierendes Anlaufmoment; hoher Strom und Erwärmung möglich. Wiederholen.
