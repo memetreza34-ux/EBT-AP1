@@ -325,3 +325,7 @@ Windungsschluss und Körperschluss richtig erkannt, Isolierlack korrekt erwähnt
 
 ## PTC und NTC
 Lernender nennt positiven und negativen Temperaturkoeffizienten sowie korrekt steigenden PTC- und sinkenden NTC-Widerstand bei steigender Temperatur. Nichtlineare Kennlinien grundsätzlich erkannt. Motorschutz-PTC mit steilem Widerstandsanstieg im Ansprechbereich erklärt; Kennlinien bauteilabhängig. Bewertung sehr gut.
+
+
+## PTC als zusätzlicher Motorschutz
+Zusätzlichen Schutz und Widerstandsanstieg erkannt, jedoch Strom- und Temperaturüberwachung verwechselt. PTC erfasst Wicklungstemperatur direkt, auch bei mangelhafter Kühlung ohne Überstrom. Auswertegerät veranlasst Abschaltung. Bewertung teilweise richtig.
