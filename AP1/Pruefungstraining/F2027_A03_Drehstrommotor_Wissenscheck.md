@@ -341,3 +341,7 @@ IE4 gegenüber IE2 richtig gewählt; geringerer Energieverbrauch, Betriebskosten
 
 ## Motorbetriebsarten
 Lernender kennt Betriebsarten noch nicht. S1 Dauerbetrieb, S2 Kurzzeitbetrieb mit ausreichender Abkühlung, S3 periodischer Aussetzbetrieb ohne wesentlichen thermischen Einfluss des Anlaufs erklärt. S4–S10 Überblick; S1–S3 als didaktische Lernpriorität, keine offizielle IHK-Gewichtung. Tabellenbuchseite nicht geprüft.
+
+
+## S2 Kontrollfrage
+30 Minuten Betrieb und anschließend Ausschalten richtig erkannt. Abkühlung bis annähernd Umgebungstemperatur ergänzt. Bewertung gut.
