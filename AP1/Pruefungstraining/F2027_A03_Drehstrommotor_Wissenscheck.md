@@ -317,3 +317,7 @@ Lernender deutet OL bei W1-W2 fälschlich als Durchgang. OL bedeutet Messbereich
 
 ## Verdacht auf Windungsschluss
 Lernender erkennt Durchgang aller Wicklungen und möglichen Kurzschluss bei 0,5 Ohm gegenüber zweimal 4,2 Ohm. Fachbegriff Windungsschluss ergänzt. Widerstandsabweichung ist ein Hinweis, kein sicherer Nachweis. Bewertung gut.
+
+
+## Fehlerarten am Motor
+Windungsschluss und Körperschluss richtig erkannt, Isolierlack korrekt erwähnt. Wicklungsschluss zwischen unterschiedlichen Wicklungen erklärt. Körperschluss ist Kontakt zum leitfähigen Gehäuse, nicht zwingend direkt zum PE. Funken sind nicht zwingend. Bewertung 2/3 als Lernbewertung.
