@@ -349,3 +349,7 @@ Lernender kennt Betriebsarten noch nicht. S1 Dauerbetrieb, S2 Kurzzeitbetrieb mi
 
 ## S3 Einschaltdauer
 40 % von 10 Minuten als 4 Minuten erkannt, aber Ein- und Ausschaltdauer verwechselt. Richtig: 4 min ein, 6 min aus. ED = t_ein/(t_ein+t_aus)*100 %. Bewertung teilweise richtig, wiederholen.
+
+
+## S3 Kontrollfrage
+60 % ED bei 10 min: 6 min ein, 4 min aus vollständig richtig. Bewertung sehr gut.
