@@ -313,3 +313,7 @@ Motor 1 mit 200 MΩ richtig als besser erkannt; hoher Isolationswiderstand begre
 
 ## Wicklungswiderstand und Unterbrechung
 Lernender deutet OL bei W1-W2 fälschlich als Durchgang. OL bedeutet Messbereichsüberschreitung; bei den gegebenen Vergleichswerten 4,2 Ohm an U und V ist eine Unterbrechung im W-Wicklungskreis naheliegend, Messkontakt prüfen. Nahezu null Ohm allein beweist keinen Wicklungskurzschluss. Wiederholen.
+
+
+## Verdacht auf Windungsschluss
+Lernender erkennt Durchgang aller Wicklungen und möglichen Kurzschluss bei 0,5 Ohm gegenüber zweimal 4,2 Ohm. Fachbegriff Windungsschluss ergänzt. Widerstandsabweichung ist ein Hinweis, kein sicherer Nachweis. Bewertung gut.
