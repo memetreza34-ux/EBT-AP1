@@ -329,3 +329,7 @@ Lernender nennt positiven und negativen Temperaturkoeffizienten sowie korrekt st
 
 ## PTC als zusätzlicher Motorschutz
 Zusätzlichen Schutz und Widerstandsanstieg erkannt, jedoch Strom- und Temperaturüberwachung verwechselt. PTC erfasst Wicklungstemperatur direkt, auch bei mangelhafter Kühlung ohne Überstrom. Auswertegerät veranlasst Abschaltung. Bewertung teilweise richtig.
+
+
+## Energieeffizienzklassen
+Lernender gibt an, IE-Klassen noch nicht zu kennen. IE1 bis IE5, Zusammenhang mit Wirkungsgrad, Energieaufnahme, Verlustleistung und Betriebskosten erklärt. Beispielwerte 75 und 90 Prozent illustrativ, keine IE-Grenzwerte. Grenzwerte abhängig von Motorleistung, Polzahl und anwendbarer Norm. Wiederholen.
