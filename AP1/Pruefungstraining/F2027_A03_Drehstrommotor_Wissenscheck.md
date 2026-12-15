@@ -345,3 +345,7 @@ Lernender kennt Betriebsarten noch nicht. S1 Dauerbetrieb, S2 Kurzzeitbetrieb mi
 
 ## S2 Kontrollfrage
 30 Minuten Betrieb und anschließend Ausschalten richtig erkannt. Abkühlung bis annähernd Umgebungstemperatur ergänzt. Bewertung gut.
+
+
+## S3 Einschaltdauer
+40 % von 10 Minuten als 4 Minuten erkannt, aber Ein- und Ausschaltdauer verwechselt. Richtig: 4 min ein, 6 min aus. ED = t_ein/(t_ein+t_aus)*100 %. Bewertung teilweise richtig, wiederholen.
