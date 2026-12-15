@@ -321,3 +321,7 @@ Lernender erkennt Durchgang aller Wicklungen und möglichen Kurzschluss bei 0,5 
 
 ## Fehlerarten am Motor
 Windungsschluss und Körperschluss richtig erkannt, Isolierlack korrekt erwähnt. Wicklungsschluss zwischen unterschiedlichen Wicklungen erklärt. Körperschluss ist Kontakt zum leitfähigen Gehäuse, nicht zwingend direkt zum PE. Funken sind nicht zwingend. Bewertung 2/3 als Lernbewertung.
+
+
+## PTC und NTC
+Lernender nennt positiven und negativen Temperaturkoeffizienten sowie korrekt steigenden PTC- und sinkenden NTC-Widerstand bei steigender Temperatur. Nichtlineare Kennlinien grundsätzlich erkannt. Motorschutz-PTC mit steilem Widerstandsanstieg im Ansprechbereich erklärt; Kennlinien bauteilabhängig. Bewertung sehr gut.
