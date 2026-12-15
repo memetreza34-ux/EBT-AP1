@@ -337,3 +337,7 @@ Lernender gibt an, IE-Klassen noch nicht zu kennen. IE1 bis IE5, Zusammenhang mi
 
 ## IE-Klassen – Kontrollfrage
 IE4 gegenüber IE2 richtig gewählt; geringerer Energieverbrauch, Betriebskosten, Verlustleistung und Verlustwärme bei vergleichbaren Motoren und gleicher mechanischer Leistung richtig genannt. Grundprinzip verstanden. Bewertung sehr gut.
+
+
+## Motorbetriebsarten
+Lernender kennt Betriebsarten noch nicht. S1 Dauerbetrieb, S2 Kurzzeitbetrieb mit ausreichender Abkühlung, S3 periodischer Aussetzbetrieb ohne wesentlichen thermischen Einfluss des Anlaufs erklärt. S4–S10 Überblick; S1–S3 als didaktische Lernpriorität, keine offizielle IHK-Gewichtung. Tabellenbuchseite nicht geprüft.
