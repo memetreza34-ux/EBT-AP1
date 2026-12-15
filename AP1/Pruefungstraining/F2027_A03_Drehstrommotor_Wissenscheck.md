@@ -333,3 +333,7 @@ Zusätzlichen Schutz und Widerstandsanstieg erkannt, jedoch Strom- und Temperatu
 
 ## Energieeffizienzklassen
 Lernender gibt an, IE-Klassen noch nicht zu kennen. IE1 bis IE5, Zusammenhang mit Wirkungsgrad, Energieaufnahme, Verlustleistung und Betriebskosten erklärt. Beispielwerte 75 und 90 Prozent illustrativ, keine IE-Grenzwerte. Grenzwerte abhängig von Motorleistung, Polzahl und anwendbarer Norm. Wiederholen.
+
+
+## IE-Klassen – Kontrollfrage
+IE4 gegenüber IE2 richtig gewählt; geringerer Energieverbrauch, Betriebskosten, Verlustleistung und Verlustwärme bei vergleichbaren Motoren und gleicher mechanischer Leistung richtig genannt. Grundprinzip verstanden. Bewertung sehr gut.
