@@ -353,3 +353,7 @@ Lernender kennt Betriebsarten noch nicht. S1 Dauerbetrieb, S2 Kurzzeitbetrieb mi
 
 ## S3 Kontrollfrage
 60 % ED bei 10 min: 6 min ein, 4 min aus vollständig richtig. Bewertung sehr gut.
+
+
+## Statorblechpaket und Wirbelströme
+Geringere Erwärmung erkannt und mit besserer Wärmeverteilung oder Kühlung erklärt. Der entscheidende Punkt ist, dass im Eisen weniger Wärme entsteht. Das wechselnde Magnetfeld induziert Wirbelströme. Die Isolierung zwischen den dünnen Blechen unterbricht große Stromschleifen und verringert die Wirbelstromverluste. Den Unterschied zwischen Wärmeentstehung und Wärmeabfuhr wiederholen.
