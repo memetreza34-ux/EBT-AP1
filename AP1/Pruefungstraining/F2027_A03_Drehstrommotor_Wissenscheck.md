@@ -365,3 +365,6 @@ Zusammenhang mit dem Magnetfeld und einem besseren Motorlauf erkannt. „Effizie
 
 ## Kurzschlussringe am Käfigläufer – 17.12.2026
 Die Aufgabe der Ringe richtig erklärt. Sie verbinden die Läuferstäbe an beiden Enden elektrisch und schließen so die Stromkreise. Dadurch kann die im Läufer induzierte Spannung einen Strom treiben. Auch das entstehende Läufermagnetfeld wurde erkannt. Für die Prüfung noch Drehmoment und Drehzahl unterscheiden. Das Zusammenwirken von Läuferstrom und Statordrehfeld erzeugt ein Drehmoment. Überwiegt es das Gegenmoment, beschleunigt der Läufer und seine Drehzahl steigt.
+
+## Synchrondrehzahl beim Asynchronmotor – 17.12.2026
+Richtig erkannt, dass bei gleicher Drehzahl und Drehrichtung von Läufer und Statordrehfeld der Schlupf null ist. Im vereinfachten Modell entfallen die induzierte Läuferspannung, der Läuferstrom und damit das elektromagnetische Drehmoment. Dass der Motor aus eigener Kraft wegen der Verluste etwas langsamer läuft, wurde ebenfalls erkannt. Entscheidend für die Induktion ist die Relativbewegung zwischen Drehfeld und Läufer. Sie besteht auch bei konstanter Drehzahl unterhalb der Synchrondrehzahl. Ein erneuter Anlauf ist dafür nicht nötig.
