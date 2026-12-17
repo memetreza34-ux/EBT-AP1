@@ -357,3 +357,8 @@ Lernender kennt Betriebsarten noch nicht. S1 Dauerbetrieb, S2 Kurzzeitbetrieb mi
 
 ## Statorblechpaket und Wirbelströme
 Geringere Erwärmung erkannt und mit besserer Wärmeverteilung oder Kühlung erklärt. Der entscheidende Punkt ist, dass im Eisen weniger Wärme entsteht. Das wechselnde Magnetfeld induziert Wirbelströme. Die Isolierung zwischen den dünnen Blechen unterbricht große Stromschleifen und verringert die Wirbelstromverluste. Den Unterschied zwischen Wärmeentstehung und Wärmeabfuhr wiederholen.
+
+Zum Vergleich mit dem massiven Eisenblock wurde nachgefragt, warum die Blechdicke wichtig ist. In einem dünnen, isolierten Blech umschließen die Stromschleifen bei gleicher Feldrichtung eine kleinere Fläche. Dadurch sinken die induzierte Spannung je Schleife und die Wirbelstromverluste.
+
+## Schrägstellung der Läuferstäbe – 17.12.2026
+Zusammenhang mit dem Magnetfeld und einem besseren Motorlauf erkannt. „Effizienter“ ist zu ungenau. Durch die Schrägstellung laufen die Abschnitte einer Läufernut zeitlich versetzt an einem Statorzahn vorbei. Die Schwankungen der Magnetkräfte gleichen sich teilweise aus. Das Drehmoment schwankt weniger, der Motor läuft ruhiger und leiser. Ein höherer Wirkungsgrad folgt daraus nicht automatisch.
