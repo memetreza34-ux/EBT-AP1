@@ -362,3 +362,6 @@ Zum Vergleich mit dem massiven Eisenblock wurde nachgefragt, warum die Blechdick
 
 ## Schrägstellung der Läuferstäbe – 17.12.2026
 Zusammenhang mit dem Magnetfeld und einem besseren Motorlauf erkannt. „Effizienter“ ist zu ungenau. Durch die Schrägstellung laufen die Abschnitte einer Läufernut zeitlich versetzt an einem Statorzahn vorbei. Die Schwankungen der Magnetkräfte gleichen sich teilweise aus. Das Drehmoment schwankt weniger, der Motor läuft ruhiger und leiser. Ein höherer Wirkungsgrad folgt daraus nicht automatisch.
+
+## Kurzschlussringe am Käfigläufer – 17.12.2026
+Die Aufgabe der Ringe richtig erklärt. Sie verbinden die Läuferstäbe an beiden Enden elektrisch und schließen so die Stromkreise. Dadurch kann die im Läufer induzierte Spannung einen Strom treiben. Auch das entstehende Läufermagnetfeld wurde erkannt. Für die Prüfung noch Drehmoment und Drehzahl unterscheiden. Das Zusammenwirken von Läuferstrom und Statordrehfeld erzeugt ein Drehmoment. Überwiegt es das Gegenmoment, beschleunigt der Läufer und seine Drehzahl steigt.
