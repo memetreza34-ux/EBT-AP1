@@ -12,6 +12,6 @@ Zieht Q1 an, unterbricht sein Öffner den Stromweg zur Spule Q2. Umgekehrt sperr
 
 ## 3. B1
 
-Das stufenförmige Zeichen im Foto spricht für einen Temperaturschalter (Thermokontakt als Öffner). Bei Übertemperatur unterbricht B1 den Steuerstromkreis. Das aktive Schütz fällt ab und der Motor stoppt. Die Bezeichnung „Sicherung“ ist hier zu ungenau.
+B1 ist das thermische Motorschutzrelais (Bimetallrelais). In der Steuerung ist sein Öffner 95–96 dargestellt. Bei Überlast öffnet er und das aktive Schütz fällt ab. Das [Bild zu Aufgabe 215](2026-12-19_Motorschutzrelais_215.md) zeigt den Zusammenhang mit den drei Bimetallen im Hauptstromkreis. Die frühere Bezeichnung als Temperaturschalter war zu ungenau.
 
 **Merksatz** – Der eigene Schließer hält, der Öffner sperrt das andere Schütz.
