@@ -21,3 +21,9 @@ So fließt auch bei geöffnetem Q1 der Motorstrom von Q2 durch B1 zum Motor. Der
 **Merksatz** – Ein gemeinsamer Motorstromweg durch B1 schützt beide Drehrichtungen.
 
 [Schaltungsbeispiel zur Wendeschützkombination, S. 40](https://docs.rs-online.com/60e9/0900766b80177f42.pdf#page=40)
+
+## Wie passt B1 direkt an Q1?
+
+Die schwarzen Punkte in Aufgabe 238 zeigen gemeinsame elektrische Anschlüsse. Sie sagen nichts über freie Klemmplätze aus. Bei passenden Wendeschützkombinationen verbindet ein Verbindersatz die beiden Schütze. Das Relais sitzt mechanisch an einem Schütz und überwacht den Strom beider Drehrichtungen. Ob die Kombination passt, bestimmt der Hersteller. Keine zusätzliche Ader neben dem Relaisstift einklemmen, wenn die Klemme dafür nicht ausdrücklich freigegeben ist. Alternativ lässt sich ein geeignetes Relais auf einem separaten Anschlusssockel montieren.
+
+[ABB – Wende-Starter mit Verbindersatz und T16, PDF-Seite 64](https://library.e.abb.com/public/b4045ec7ed6a4dcaa610d8c3c2c628d0/2CDC001008C0110_Kap_01.pdf#page=64)
