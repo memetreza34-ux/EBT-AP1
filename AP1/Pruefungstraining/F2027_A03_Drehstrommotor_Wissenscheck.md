@@ -390,3 +390,7 @@ Antwort: Der Bremswiderstand regelt die aus dem DC-Zwischenkreis kommende Energi
 
 ## Dimensionierung Bremswiderstand – 21.12.2026
 Antwort: Der Widerstand soll sich gut abkühlen lassen und elektrische Energie in Wärme umwandeln können. Bewertung richtig. Präzisierung: Auslegung nach anfallender Bremsleistung, Energie und Einschaltdauer; Wärmeabfuhr muss Überhitzung vermeiden. Elektrischer Widerstandswert und zulässige Chopper-/Umrichterdaten sind ebenfalls einzuhalten. Lernfortschritt: Energieumwandlung und Wärmeabfuhr verstanden.
+
+
+## Bremswiderstand versus rückspeisefähiger Frequenzumrichter – 21.12.2026
+Antwort: Bremswiderstand wandelt Bremsenergie in Wärme, rückspeisefähiger Umrichter führt sie als Strom zurück. Bewertung richtig. Präzisierung: In beiden Fällen ist der mechanisch angetriebene Motor generatorisch; Unterschied ist die Behandlung der erzeugten elektrischen Energie. Bremswiderstand setzt sie in Wärme um, rückspeisefähiger Umrichter speist sie bei geeigneter Anlage ins Stromnetz zurück. Thema verstanden.
