@@ -374,3 +374,7 @@ Negativen Schlupf, induzierte Läuferspannung und Läuferstrom richtig erkannt. 
 
 ## Bremsenergie beim Absenken einer Kranlast – 17.12.2026
 Die Antwort bezog sich auf die Erwärmung des Motors. Ob er sich weniger erwärmt, lässt sich aus dem Generatorbetrieb allein nicht ableiten. Die sinkende Last treibt den Motor an. Er wandelt einen Teil der Lageenergie in elektrische Energie um. Ein rückspeisefähiger Frequenzumrichter kann sie ins Netz zurückführen, sodass andere Verbraucher sie nutzen können. Eine weitere Möglichkeit ist die Umwandlung der Bremsenergie in Wärme in einem Bremswiderstand. Rückspeisung und Wärmeabgabe unterscheiden und wiederholen.
+
+
+## Generatorisches Bremsen – Zwischenkreisüberspannung, 21.12.2026
+Frage: Was passiert bei starkem Bremsen ohne Rückspeisemöglichkeit und ohne Bremswiderstand? Antwort: Energie werde in Gleichstrom umgewandelt und zurückgespeist. Teilweise richtig: Energie kann über Gleichrichtung in den DC-Zwischenkreis gelangen, aber ohne rückspeisefähige Netzeinspeisung ist eine Rückspeisung ins Netz nicht möglich. Die Bremsenergie lädt Zwischenkreiskondensatoren, die Gleichspannung steigt; bei zu hoher Spannung schaltet der Frequenzumrichter typischerweise wegen Überspannung ab. Merksatz: Ohne Energieabfuhr steigt beim generatorischen Bremsen die Zwischenkreisspannung. Wiederholung erforderlich.
