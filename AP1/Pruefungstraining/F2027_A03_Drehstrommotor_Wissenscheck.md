@@ -394,3 +394,7 @@ Antwort: Der Widerstand soll sich gut abkühlen lassen und elektrische Energie i
 
 ## Bremswiderstand versus rückspeisefähiger Frequenzumrichter – 21.12.2026
 Antwort: Bremswiderstand wandelt Bremsenergie in Wärme, rückspeisefähiger Umrichter führt sie als Strom zurück. Bewertung richtig. Präzisierung: In beiden Fällen ist der mechanisch angetriebene Motor generatorisch; Unterschied ist die Behandlung der erzeugten elektrischen Energie. Bremswiderstand setzt sie in Wärme um, rückspeisefähiger Umrichter speist sie bei geeigneter Anlage ins Stromnetz zurück. Thema verstanden.
+
+
+## Hoher Anlaufstrom beim Asynchronmotor – 21.12.2026
+Frage: Warum nimmt der Asynchronmotor beim Einschalten deutlich mehr Strom als im Nennbetrieb auf? Antwort: wegen des Drehmagnetfelds. Bewertung teilweise richtig: Das Drehfeld gehört zur Erklärung, entscheidend ist der Schlupf s=100 % bei Rotorstillstand. Hohe Relativgeschwindigkeit induziert eine Rotor-EMK und Rotorströme; diese werden elektromagnetisch auf den Stator zurückgewirkt, sodass hoher Netz-Anlaufstrom fließt. Beim Hochlaufen sinkt der Schlupf und üblicherweise der Strom. Wiederholung empfohlen.
