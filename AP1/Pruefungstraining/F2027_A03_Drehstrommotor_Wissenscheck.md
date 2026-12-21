@@ -378,3 +378,7 @@ Die Antwort bezog sich auf die Erwärmung des Motors. Ob er sich weniger erwärm
 
 ## Generatorisches Bremsen – Zwischenkreisüberspannung, 21.12.2026
 Frage: Was passiert bei starkem Bremsen ohne Rückspeisemöglichkeit und ohne Bremswiderstand? Antwort: Energie werde in Gleichstrom umgewandelt und zurückgespeist. Teilweise richtig: Energie kann über Gleichrichtung in den DC-Zwischenkreis gelangen, aber ohne rückspeisefähige Netzeinspeisung ist eine Rückspeisung ins Netz nicht möglich. Die Bremsenergie lädt Zwischenkreiskondensatoren, die Gleichspannung steigt; bei zu hoher Spannung schaltet der Frequenzumrichter typischerweise wegen Überspannung ab. Merksatz: Ohne Energieabfuhr steigt beim generatorischen Bremsen die Zwischenkreisspannung. Wiederholung erforderlich.
+
+
+## Kontrollfrage Diodengleichrichter und Rückspeisung – 21.12.2026
+Antwort: Energie kann wegen der Dioden nur in eine Richtung fließen. Bewertung: richtig für den üblichen nicht rückspeisefähigen Diodengleichrichter. Dioden sperren Rückfluss vom Gleichspannungszwischenkreis zum Netz; bei generatorischem Bremsen und ohne Bremswiderstand/andere Energieabfuhr lädt die Energie den Zwischenkreis auf, Spannung steigt, ggf. Überspannungsabschaltung. Rückspeisefähige Umrichter besitzen dafür eine geeignete aktive Netzeinspeisung. Verständnis verbessert.
