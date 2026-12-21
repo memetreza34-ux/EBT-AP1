@@ -382,3 +382,7 @@ Frage: Was passiert bei starkem Bremsen ohne Rückspeisemöglichkeit und ohne Br
 
 ## Kontrollfrage Diodengleichrichter und Rückspeisung – 21.12.2026
 Antwort: Energie kann wegen der Dioden nur in eine Richtung fließen. Bewertung: richtig für den üblichen nicht rückspeisefähigen Diodengleichrichter. Dioden sperren Rückfluss vom Gleichspannungszwischenkreis zum Netz; bei generatorischem Bremsen und ohne Bremswiderstand/andere Energieabfuhr lädt die Energie den Zwischenkreis auf, Spannung steigt, ggf. Überspannungsabschaltung. Rückspeisefähige Umrichter besitzen dafür eine geeignete aktive Netzeinspeisung. Verständnis verbessert.
+
+
+## Bremswiderstand am Frequenzumrichter – 21.12.2026
+Antwort: Der Bremswiderstand regelt die aus dem DC-Zwischenkreis kommende Energie. Teilweise richtig: Zusammenhang mit dem Zwischenkreis erkannt, aber die Energieumwandlung fehlte. Ein Bremschopper schaltet bei Bedarf den Bremswiderstand zu; dieser wandelt überschüssige elektrische Bremsenergie in Wärme um und begrenzt so den Anstieg der Zwischenkreisspannung. Der Widerstand selbst regelt nicht aktiv. Kontrollfrage zur Energieumwandlung sinnvoll.
