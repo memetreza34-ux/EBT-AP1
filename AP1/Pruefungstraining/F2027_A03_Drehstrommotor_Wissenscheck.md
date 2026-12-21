@@ -386,3 +386,7 @@ Antwort: Energie kann wegen der Dioden nur in eine Richtung fließen. Bewertung:
 
 ## Bremswiderstand am Frequenzumrichter – 21.12.2026
 Antwort: Der Bremswiderstand regelt die aus dem DC-Zwischenkreis kommende Energie. Teilweise richtig: Zusammenhang mit dem Zwischenkreis erkannt, aber die Energieumwandlung fehlte. Ein Bremschopper schaltet bei Bedarf den Bremswiderstand zu; dieser wandelt überschüssige elektrische Bremsenergie in Wärme um und begrenzt so den Anstieg der Zwischenkreisspannung. Der Widerstand selbst regelt nicht aktiv. Kontrollfrage zur Energieumwandlung sinnvoll.
+
+
+## Dimensionierung Bremswiderstand – 21.12.2026
+Antwort: Der Widerstand soll sich gut abkühlen lassen und elektrische Energie in Wärme umwandeln können. Bewertung richtig. Präzisierung: Auslegung nach anfallender Bremsleistung, Energie und Einschaltdauer; Wärmeabfuhr muss Überhitzung vermeiden. Elektrischer Widerstandswert und zulässige Chopper-/Umrichterdaten sind ebenfalls einzuhalten. Lernfortschritt: Energieumwandlung und Wärmeabfuhr verstanden.
