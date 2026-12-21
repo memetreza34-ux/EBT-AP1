@@ -398,3 +398,7 @@ Antwort: Bremswiderstand wandelt Bremsenergie in Wärme, rückspeisefähiger Umr
 
 ## Hoher Anlaufstrom beim Asynchronmotor – 21.12.2026
 Frage: Warum nimmt der Asynchronmotor beim Einschalten deutlich mehr Strom als im Nennbetrieb auf? Antwort: wegen des Drehmagnetfelds. Bewertung teilweise richtig: Das Drehfeld gehört zur Erklärung, entscheidend ist der Schlupf s=100 % bei Rotorstillstand. Hohe Relativgeschwindigkeit induziert eine Rotor-EMK und Rotorströme; diese werden elektromagnetisch auf den Stator zurückgewirkt, sodass hoher Netz-Anlaufstrom fließt. Beim Hochlaufen sinkt der Schlupf und üblicherweise der Strom. Wiederholung empfohlen.
+
+
+## Kontrollfrage Anlaufschlupf – 21.12.2026
+Drehfelddrehzahl 1500 min⁻¹, Rotorstillstand. Antwort 100 %. Richtig. s=(1500 min⁻¹−0 min⁻¹)/(1500 min⁻¹)·100 %=100 %. Anlaufschlupf verstanden.
