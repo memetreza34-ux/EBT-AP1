@@ -16,3 +16,6 @@ PT=5 s, IN nur 3 s aktiv. Antwort: nach 5 s Ausgangssignal. Falsch. Q bleibt 0, 
 
 ## TON Kontrollfrage – 22.12.2026
 PT=5 s, IN=1 für 8 s. Antwort: nach 5 s für 3 s Ausgangssignal. Richtig. t_Q=8 s−5 s=3 s. Verständnis verbessert.
+
+## Merker und Ausgang – 22.12.2026
+Antwort: Merker hält Signal, Ausgang gibt es extern aus. Teilweise richtig. Merker speichert interne Zustände/Zwischenergebnisse, Q steuert zugeordnete externe Betriebsmittel. Merker nicht automatisch remanent; Zustand kann durch Programm überschrieben werden. Remanenz wiederholen.
