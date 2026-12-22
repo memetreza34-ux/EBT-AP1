@@ -34,3 +34,6 @@ Antwort: nicht gewusst. Positive Flanke 0→1, negative Flanke 1→0; Flankenbau
 
 ## Induktive und kapazitive Sensoren – 22.12.2026
 Antwort: kapazitiv fast alles, induktiv nur Metall. Richtig. Induktiv elektromagnetisches Feld/Wirbelströme; kapazitiv Kapazitätsänderung durch Metall und Nichtmetall, abhängig von Material und Abstand.
+
+## Dreileitersensor Aderfarben – 22.12.2026
+Antwort: nicht gewusst. Üblicher 24-V-DC-Sensor: BN braun L+ 24 V, BU blau M 0 V, BK schwarz Schaltausgang. Herstelleranschlussplan beachten. Wiederholung nötig.
