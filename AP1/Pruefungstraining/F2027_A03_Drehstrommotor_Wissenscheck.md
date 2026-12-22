@@ -414,3 +414,7 @@ Antwort: thermischer Auslöser. Richtig für länger anhaltenden Überstrom unte
 
 ## Anlaufstrom und Auslöseverzögerung – 22.12.2026
 Antwort: Auslösung erst nach etwa zwei Sekunden. Teilweise richtig: thermische Trägheit verstanden, aber keine feste Auslösezeit. Auslösung abhängig von Strom, Vorwärmung und Kennlinie. Magnetische Schwelle muss oberhalb des normalen Anlaufstroms liegen. Wiederholung: stromabhängige Auslösezeit.
+
+
+## Einstellung Motorschutzschalter – 22.12.2026
+Antwort: Anlaufstrom höher als Betriebsstrom, wird wegen Zeitverzögerung toleriert. Richtig; Einstellung auf Anlaufstrom würde ausreichenden Überlastschutz verhindern. Bei direkter Anordnung in der Netzzuleitung Einstellung nach Motornennstrom und Herstellerangaben. Zusammenhang verstanden.
