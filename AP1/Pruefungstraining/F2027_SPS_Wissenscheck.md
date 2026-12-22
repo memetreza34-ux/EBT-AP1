@@ -40,3 +40,6 @@ Antwort: nicht gewusst. Üblicher 24-V-DC-Sensor: BN braun L+ 24 V, BU blau M 0 
 
 ## PNP/NPN-Sensor – 22.12.2026
 Antwort: nicht gewusst. PNP plusschaltend (aktiver Ausgang nahe L+ 24 V), NPN minusschaltend (aktiver Ausgang nahe M 0 V). Passenden SPS-Eingang und Herstelleranschlussplan beachten. Wiederholung nötig.
+
+## Sensorwahl Holzbrett – 22.12.2026
+Antwort: kapazitiv. Richtige Auswahl; Begründung ergänzen: Holz ist nichtmetallisch und verändert die Kapazität, sofern Sensor und Schaltabstand geeignet sind.
