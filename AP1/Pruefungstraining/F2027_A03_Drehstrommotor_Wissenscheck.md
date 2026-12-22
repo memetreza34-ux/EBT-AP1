@@ -406,3 +406,7 @@ Drehfelddrehzahl 1500 min⁻¹, Rotorstillstand. Antwort 100 %. Richtig. s=(1500
 
 ## Blockierter Rotor – 22.12.2026
 Antwort: Motor würde sich stark erwärmen. Richtig. Bei direkter Netzversorgung bleibt der Schlupf bei 100 %, hoher Strom fließt dauerhaft, Eigenlüftung durch wellengekoppelten Lüfter fehlt. Gefahr thermischer Schäden an der Wicklungsisolierung. Zusammenhang verstanden; Ursache hoher Strom ergänzen.
+
+
+## Motorschutz bei blockiertem Rotor – 22.12.2026
+Antwort: thermischer Auslöser. Richtig für länger anhaltenden Überstrom unterhalb der magnetischen Auslöseschwelle. Thermisch: Überlastschutz; elektromagnetisch: Kurzschlussschutz. Zuordnung verstanden.
