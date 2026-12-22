@@ -402,3 +402,7 @@ Frage: Warum nimmt der Asynchronmotor beim Einschalten deutlich mehr Strom als i
 
 ## Kontrollfrage Anlaufschlupf – 21.12.2026
 Drehfelddrehzahl 1500 min⁻¹, Rotorstillstand. Antwort 100 %. Richtig. s=(1500 min⁻¹−0 min⁻¹)/(1500 min⁻¹)·100 %=100 %. Anlaufschlupf verstanden.
+
+
+## Blockierter Rotor – 22.12.2026
+Antwort: Motor würde sich stark erwärmen. Richtig. Bei direkter Netzversorgung bleibt der Schlupf bei 100 %, hoher Strom fließt dauerhaft, Eigenlüftung durch wellengekoppelten Lüfter fehlt. Gefahr thermischer Schäden an der Wicklungsisolierung. Zusammenhang verstanden; Ursache hoher Strom ergänzen.
