@@ -11,3 +11,6 @@ Antwort: 3/2 für einfachwirkenden, 5/2 für doppeltwirkenden Zylinder. Richtig 
 
 ## Drosselrückschlagventil – 22.12.2026
 Antwort: beeinflusst Ein- oder Ausfahrgeschwindigkeit durch Druckluftdrosselung in einer Richtung; für beide Richtungen zwei Ventile. Vollständig richtig. Volumenstrom wird in einer Richtung gedrosselt, Gegenrichtung weitgehend frei; bei doppeltwirkenden Zylindern häufig Abluftdrosselung für gleichmäßige Bewegung.
+
+## Druckregler und Drosselventil – 22.12.2026
+Antwort: Drosselventil Geschwindigkeit, Druckregler Kraft. Richtig. Druck p bestimmt theoretische Kraft F=p·A, Volumenstrom beeinflusst Geschwindigkeit. Einheiten N=N/mm²·mm².
