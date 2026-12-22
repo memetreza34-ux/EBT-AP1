@@ -5,3 +5,6 @@ Antwort: einfachwirkend mit Feder, doppeltwirkend Druckluft zum Aus- und Einfahr
 
 ## 5/2-Wegeventil – 22.12.2026
 Antwort: 5 Ruhestellungen, 2 Schaltstellungen. Teilweise richtig. 5 Anschlüsse, 2 Schaltstellungen. 1 Druckversorgung, 2/4 Arbeitsanschlüsse, 3/5 Entlüftung. Wiederholung nötig.
+
+## Ventilauswahl – 22.12.2026
+Antwort: 3/2 für einfachwirkenden, 5/2 für doppeltwirkenden Zylinder. Richtig für übliche Schaltungen. Zwei Arbeitsanschlüsse für abwechselnde Be- und Entlüftung beim doppeltwirkenden Zylinder.
