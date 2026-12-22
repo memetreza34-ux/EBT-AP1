@@ -13,3 +13,6 @@ Antwort: TON Einschaltverzögerung, TOF Ausschaltverzögerung. Richtige Zuordnun
 
 ## TON bei zu kurzem Eingangssignal – 22.12.2026
 PT=5 s, IN nur 3 s aktiv. Antwort: nach 5 s Ausgangssignal. Falsch. Q bleibt 0, ET wird beim Abfallen von IN auf 0 s zurückgesetzt. Eingang muss für PT ununterbrochen anliegen. Wiederholung nötig.
+
+## TON Kontrollfrage – 22.12.2026
+PT=5 s, IN=1 für 8 s. Antwort: nach 5 s für 3 s Ausgangssignal. Richtig. t_Q=8 s−5 s=3 s. Verständnis verbessert.
