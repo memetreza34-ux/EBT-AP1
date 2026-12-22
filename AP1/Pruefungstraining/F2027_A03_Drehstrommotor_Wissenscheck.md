@@ -410,3 +410,7 @@ Antwort: Motor würde sich stark erwärmen. Richtig. Bei direkter Netzversorgung
 
 ## Motorschutz bei blockiertem Rotor – 22.12.2026
 Antwort: thermischer Auslöser. Richtig für länger anhaltenden Überstrom unterhalb der magnetischen Auslöseschwelle. Thermisch: Überlastschutz; elektromagnetisch: Kurzschlussschutz. Zuordnung verstanden.
+
+
+## Anlaufstrom und Auslöseverzögerung – 22.12.2026
+Antwort: Auslösung erst nach etwa zwei Sekunden. Teilweise richtig: thermische Trägheit verstanden, aber keine feste Auslösezeit. Auslösung abhängig von Strom, Vorwärmung und Kennlinie. Magnetische Schwelle muss oberhalb des normalen Anlaufstroms liegen. Wiederholung: stromabhängige Auslösezeit.
