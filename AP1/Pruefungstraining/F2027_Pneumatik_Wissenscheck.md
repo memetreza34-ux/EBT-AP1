@@ -8,3 +8,6 @@ Antwort: 5 Ruhestellungen, 2 Schaltstellungen. Teilweise richtig. 5 Anschlüsse,
 
 ## Ventilauswahl – 22.12.2026
 Antwort: 3/2 für einfachwirkenden, 5/2 für doppeltwirkenden Zylinder. Richtig für übliche Schaltungen. Zwei Arbeitsanschlüsse für abwechselnde Be- und Entlüftung beim doppeltwirkenden Zylinder.
+
+## Drosselrückschlagventil – 22.12.2026
+Antwort: beeinflusst Ein- oder Ausfahrgeschwindigkeit durch Druckluftdrosselung in einer Richtung; für beide Richtungen zwei Ventile. Vollständig richtig. Volumenstrom wird in einer Richtung gedrosselt, Gegenrichtung weitgehend frei; bei doppeltwirkenden Zylindern häufig Abluftdrosselung für gleichmäßige Bewegung.
