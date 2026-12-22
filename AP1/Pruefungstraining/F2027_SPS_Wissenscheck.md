@@ -22,3 +22,6 @@ Antwort: Merker hält Signal, Ausgang gibt es extern aus. Teilweise richtig. Mer
 
 ## Remanenz – 22.12.2026
 Antwort: nicht gewusst. Remanente Speicher behalten konfigurierte Werte bei Spannungsausfall. Beispiel Stückzähler 150 bleibt erhalten; nicht remanenter Zähler kann auf Startwert zurückgesetzt werden. Gefährlichen Wiederanlauf verhindern. Wiederholung erforderlich.
+
+## UND/ODER – 22.12.2026
+Antwort: ODER mindestens ein Signal, UND beide Signale. Richtig. UND entspricht Reihenschaltung, ODER Parallelschaltung von Schließerkontakten.
