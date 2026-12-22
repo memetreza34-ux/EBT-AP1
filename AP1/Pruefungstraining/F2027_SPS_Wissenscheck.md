@@ -43,3 +43,6 @@ Antwort: nicht gewusst. PNP plusschaltend (aktiver Ausgang nahe L+ 24 V), NPN mi
 
 ## Sensorwahl Holzbrett – 22.12.2026
 Antwort: kapazitiv. Richtige Auswahl; Begründung ergänzen: Holz ist nichtmetallisch und verändert die Kapazität, sofern Sensor und Schaltabstand geeignet sind.
+
+## Schalthysterese – 22.12.2026
+Antwort: Einschalten bei 8 mm, Ausschalten bei 11 mm, Hysterese 3 mm; verhindert Flattern und Mehrfachsignale eines Werkstücks. Vollständig richtig. H=11 mm−8 mm=3 mm (hypothetisches Beispiel, keine konkreten Herstellerdaten).
