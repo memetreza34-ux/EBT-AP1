@@ -28,3 +28,6 @@ Antwort: ODER mindestens ein Signal, UND beide Signale. Richtig. UND entspricht 
 
 ## OR/XOR – 22.12.2026
 Antwort: OR auch bei beiden Eingängen 1; XOR bei zwei Eingängen genau einer 1, sonst 0. Vollständig richtig.
+
+## Flankenerkennung – 22.12.2026
+Antwort: nicht gewusst. Positive Flanke 0→1, negative Flanke 1→0; Flankenbaustein erzeugt Impuls für einen SPS-Zyklus. Verhindert Mehrfachzählung bei zyklischer pegelgesteuerter Zählung; IEC-CTU besitzt bereits positive Flankenauswertung. Wiederholung nötig.
