@@ -37,3 +37,6 @@ Antwort: kapazitiv fast alles, induktiv nur Metall. Richtig. Induktiv elektromag
 
 ## Dreileitersensor Aderfarben – 22.12.2026
 Antwort: nicht gewusst. Üblicher 24-V-DC-Sensor: BN braun L+ 24 V, BU blau M 0 V, BK schwarz Schaltausgang. Herstelleranschlussplan beachten. Wiederholung nötig.
+
+## PNP/NPN-Sensor – 22.12.2026
+Antwort: nicht gewusst. PNP plusschaltend (aktiver Ausgang nahe L+ 24 V), NPN minusschaltend (aktiver Ausgang nahe M 0 V). Passenden SPS-Eingang und Herstelleranschlussplan beachten. Wiederholung nötig.
