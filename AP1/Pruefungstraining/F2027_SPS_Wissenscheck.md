@@ -46,3 +46,6 @@ Antwort: kapazitiv. Richtige Auswahl; Begründung ergänzen: Holz ist nichtmetal
 
 ## Schalthysterese – 22.12.2026
 Antwort: Einschalten bei 8 mm, Ausschalten bei 11 mm, Hysterese 3 mm; verhindert Flattern und Mehrfachsignale eines Werkstücks. Vollständig richtig. H=11 mm−8 mm=3 mm (hypothetisches Beispiel, keine konkreten Herstellerdaten).
+
+## Optische Sensoren – 22.12.2026
+Antwort: Einweglichtschranke getrennte Gehäuse, große Reichweite; Reflexionslichtschranke gemeinsames Gehäuse, transparente Objekte; Reflexionslichttaster gemeinsames Gehäuse, Tastweite abhängig vom Reflexionsgrad. Größtenteils richtig. Reflexionslichtschranke benötigt separaten Reflektor; transparente Objekte erfordern geeignete Ausführung. Beim Lichttaster reflektiert das Objekt selbst. Nutzer kann Eigenschaften im Tabellenbuch nachschlagen. Funktionsprinzip festigen.
