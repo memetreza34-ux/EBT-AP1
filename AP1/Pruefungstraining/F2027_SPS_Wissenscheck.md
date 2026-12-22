@@ -10,3 +10,6 @@ Antwort: letzter Buchstabe hat Vorrang. Richtig für Siemens TIA Portal: RS setz
 
 ## TON und TOF – 22.12.2026
 Antwort: TON Einschaltverzögerung, TOF Ausschaltverzögerung. Richtige Zuordnung. TON Q nach PT ein, sofort aus; TOF Q sofort ein, nach PT aus. Normales Verhalten ohne Sonderfälle.
+
+## TON bei zu kurzem Eingangssignal – 22.12.2026
+PT=5 s, IN nur 3 s aktiv. Antwort: nach 5 s Ausgangssignal. Falsch. Q bleibt 0, ET wird beim Abfallen von IN auf 0 s zurückgesetzt. Eingang muss für PT ununterbrochen anliegen. Wiederholung nötig.
