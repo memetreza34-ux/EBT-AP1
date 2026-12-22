@@ -25,3 +25,6 @@ Antwort: nicht gewusst. Remanente Speicher behalten konfigurierte Werte bei Span
 
 ## UND/ODER – 22.12.2026
 Antwort: ODER mindestens ein Signal, UND beide Signale. Richtig. UND entspricht Reihenschaltung, ODER Parallelschaltung von Schließerkontakten.
+
+## OR/XOR – 22.12.2026
+Antwort: OR auch bei beiden Eingängen 1; XOR bei zwei Eingängen genau einer 1, sonst 0. Vollständig richtig.
