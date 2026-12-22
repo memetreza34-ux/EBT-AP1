@@ -19,3 +19,6 @@ PT=5 s, IN=1 für 8 s. Antwort: nach 5 s für 3 s Ausgangssignal. Richtig. t_Q=8
 
 ## Merker und Ausgang – 22.12.2026
 Antwort: Merker hält Signal, Ausgang gibt es extern aus. Teilweise richtig. Merker speichert interne Zustände/Zwischenergebnisse, Q steuert zugeordnete externe Betriebsmittel. Merker nicht automatisch remanent; Zustand kann durch Programm überschrieben werden. Remanenz wiederholen.
+
+## Remanenz – 22.12.2026
+Antwort: nicht gewusst. Remanente Speicher behalten konfigurierte Werte bei Spannungsausfall. Beispiel Stückzähler 150 bleibt erhalten; nicht remanenter Zähler kann auf Startwert zurückgesetzt werden. Gefährlichen Wiederanlauf verhindern. Wiederholung erforderlich.
